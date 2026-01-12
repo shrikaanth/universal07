@@ -1,6 +1,7 @@
 const mysql = require('mysql2/promise');
 const fs = require('fs');
 const path = require('path');
+require('dotenv').config();
 
 async function setupDatabase() {
     console.log('============================================================');
@@ -10,12 +11,13 @@ async function setupDatabase() {
     try {
         // Connect without selecting database
         const connection = await mysql.createConnection({
-            host: 'localhost',
-            port: 3306,
-            user: 'root',
-            password: '',
+            host: process.env.DB_HOST || 'localhost',
+            port: process.env.DB_PORT || 3306,
+            user: process.env.DB_USER || 'root',
+            password: process.env.DB_PASSWORD || '',
             multipleStatements: true
         });
+
 
         console.log('✓ Connected to MySQL');
 
