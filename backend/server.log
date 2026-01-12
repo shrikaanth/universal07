@@ -1,0 +1,96 @@
+✓ Database connected successfully
+node:events:496
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::5003
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Function.listen (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\server.js:80:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 5003
+}
+
+Node.js v22.18.0
+✓ Database connected successfully
+node:events:496
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::5003
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Function.listen (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\server.js:80:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 5003
+}
+
+Node.js v22.18.0
+✓ Database connected successfully
+============================================================
+Universal Cables Limited - Incentive Management System
+============================================================
+🚀 Server running on http://localhost:5004
+📊 API Health: http://localhost:5004/api/health
+🌍 Environment: development
+🔗 CORS Origin: http://localhost:3000,http://localhost:3001
+============================================================
+Finding variant for Machine 43, Dia 20
+Checking Variant 499: {"max_dia":25}
+Match found: 499
+Preview Calculation Error: ReferenceError: faults_repaired is not defined
+    at C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\routes\production.routes.js:38:39
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+Finding variant for Machine 18, Dia 1.5
+Checking Variant 60: {}
+findMatchingVariant Error: Error: No matching variant found for Machine 18, Dia 1.5. Checked 1 active variants. Top 5: [{"id":60,"params":"{}"}]
+    at findMatchingVariant (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\services\incentiveCalculationEngine.js:218:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\routes\production.routes.js:92:29
+Error submitting production: Error: No matching variant found for Machine 18, Dia 1.5. Checked 1 active variants. Top 5: [{"id":60,"params":"{}"}]
+    at findMatchingVariant (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\services\incentiveCalculationEngine.js:218:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\routes\production.routes.js:92:29
+Finding variant for Machine 18, Dia 1.5
+Checking Variant 60: {}
+findMatchingVariant Error: Error: No matching variant found for Machine 18, Dia 1.5. Checked 1 active variants. Top 5: [{"id":60,"params":"{}"}]
+    at findMatchingVariant (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\services\incentiveCalculationEngine.js:218:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\routes\production.routes.js:92:29
+Error submitting production: Error: No matching variant found for Machine 18, Dia 1.5. Checked 1 active variants. Top 5: [{"id":60,"params":"{}"}]
+    at findMatchingVariant (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\services\incentiveCalculationEngine.js:218:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\routes\production.routes.js:92:29
+Finding variant for Machine 18, Dia 1.5
+Checking Variant 60: {"min_dia":1,"max_dia":2}
+Match found: 60
+Error submitting production: Error: Unknown column 'user_id' in 'field list'
+    at PromisePoolConnection.query (C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\node_modules\mysql2\lib\promise\connection.js:29:22)
+    at C:\Users\shrik\OneDrive\Desktop\Universal Cables Limited\backend\routes\production.routes.js:99:45
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: 'INSERT INTO production_entries \n' +
+    '            (machine_id, user_id, date, shift, variant_id, produced_qty, hours_run, workers_count, size_changeovers, faults_repaired, cable_diameter, status)\n' +
+    "            VALUES (18, 1, '2025-10-30', 'A', 60, 1000, 8, 1, 0, 0, 1.5, 'PENDING')",
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'user_id' in 'field list'"
+}

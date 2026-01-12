@@ -1,0 +1,3918 @@
+[
+  {
+    "name": "120 MM SHEATHING LINE",
+    "schemes": [
+      {
+        "name": "Inner Sheath",
+        "variants": [
+          {
+            "name": "15.1 to 25",
+            "params": {
+              "min_dia": 15.1,
+              "max_dia": 25
+            },
+            "slabs": [
+              {
+                "from": 15.1,
+                "to": 25,
+                "rate": 13000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 10000,
+                "to": 13000,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "25.1 to 35",
+            "params": {
+              "min_dia": 25.1,
+              "max_dia": 35
+            },
+            "slabs": [
+              {
+                "from": 25.1,
+                "to": 35,
+                "rate": 11000,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 8000,
+                "to": 11000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "35.1 to 40",
+            "params": {
+              "min_dia": 35.1,
+              "max_dia": 40
+            },
+            "slabs": [
+              {
+                "from": 35.1,
+                "to": 40,
+                "rate": 9000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6500,
+                "to": 9000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "40.1 to 45",
+            "params": {
+              "min_dia": 40.1,
+              "max_dia": 45
+            },
+            "slabs": [
+              {
+                "from": 40.1,
+                "to": 45,
+                "rate": 7000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5000,
+                "to": 7000,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "45.1 to 50",
+            "params": {
+              "min_dia": 45.1,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 45.1,
+                "to": 50,
+                "rate": 6000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4000,
+                "to": 6000,
+                "rate": 2.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "50.1 and above",
+            "params": {
+              "min_dia": 50.1
+            },
+            "slabs": [
+              {
+                "from": 50.1,
+                "to": 999999,
+                "rate": 3000,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "up to 15",
+            "params": {
+              "max_dia": 15
+            },
+            "slabs": [
+              {
+                "from": 11000,
+                "to": 16000,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Outer sheath(Armoured cable)",
+        "variants": [
+          {
+            "name": "15.1 to 25",
+            "params": {
+              "min_dia": 15.1,
+              "max_dia": 25
+            },
+            "slabs": [
+              {
+                "from": 15.1,
+                "to": 25,
+                "rate": 8000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5200,
+                "to": 6400,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "25.1 to 35",
+            "params": {
+              "min_dia": 25.1,
+              "max_dia": 35
+            },
+            "slabs": [
+              {
+                "from": 25.1,
+                "to": 35,
+                "rate": 7000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4500,
+                "to": 5600,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "35.1 to 40",
+            "params": {
+              "min_dia": 35.1,
+              "max_dia": 40
+            },
+            "slabs": [
+              {
+                "from": 35.1,
+                "to": 40,
+                "rate": 6000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3900,
+                "to": 4800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "40.1 to 45",
+            "params": {
+              "min_dia": 40.1,
+              "max_dia": 45
+            },
+            "slabs": [
+              {
+                "from": 40.1,
+                "to": 45,
+                "rate": 5000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3000,
+                "to": 4000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "45.1 to 50",
+            "params": {
+              "min_dia": 45.1,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 45.1,
+                "to": 50,
+                "rate": 4800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2800,
+                "to": 3800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "50.1 and above",
+            "params": {
+              "min_dia": 50.1
+            },
+            "slabs": [
+              {
+                "from": 50.1,
+                "to": 999999,
+                "rate": 2500,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Up to 15",
+            "params": {
+              "max_dia": 15
+            },
+            "slabs": [
+              {
+                "from": 6500,
+                "to": 8000,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "150mm/175mm sheathing machine extruder",
+    "schemes": [
+      {
+        "name": "INNER SHEATH WITH ZHFR COMPOUND",
+        "variants": [
+          {
+            "name": "31 to 40",
+            "params": {
+              "min_dia": 31,
+              "max_dia": 40
+            },
+            "slabs": [
+              {
+                "from": 31,
+                "to": 40,
+                "rate": 3000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2000,
+                "to": 2700,
+                "rate": 6,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "41 to 50",
+            "params": {
+              "min_dia": 41,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 41,
+                "to": 50,
+                "rate": 2500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1800,
+                "to": 2500,
+                "rate": 7,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "51 to 60",
+            "params": {
+              "min_dia": 51,
+              "max_dia": 60
+            },
+            "slabs": [
+              {
+                "from": 51,
+                "to": 60,
+                "rate": 2000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1600,
+                "to": 2000,
+                "rate": 8,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "61 to 70",
+            "params": {
+              "min_dia": 61,
+              "max_dia": 70
+            },
+            "slabs": [
+              {
+                "from": 61,
+                "to": 70,
+                "rate": 1800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1400,
+                "to": 1900,
+                "rate": 8,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "71 to 80",
+            "params": {
+              "min_dia": 71,
+              "max_dia": 80
+            },
+            "slabs": [
+              {
+                "from": 71,
+                "to": 80,
+                "rate": 1600,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1500,
+                "to": 1800,
+                "rate": 9,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "81 to 90",
+            "params": {
+              "min_dia": 81,
+              "max_dia": 90
+            },
+            "slabs": [
+              {
+                "from": 81,
+                "to": 90,
+                "rate": 1500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1400,
+                "to": 1700,
+                "rate": 9,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "91 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 91,
+                "to": 100,
+                "rate": 1400,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1300,
+                "to": 1600,
+                "rate": 10,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Up to 30",
+            "params": {
+              "max_dia": 30
+            },
+            "slabs": [
+              {
+                "from": 3000,
+                "to": 3800,
+                "rate": 6,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner sheath",
+        "variants": [
+          {
+            "name": "100 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 100,
+                "to": 105,
+                "rate": 1600,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1600,
+                "to": 2000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2001,
+                "to": 2200,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "106 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 106,
+                "to": 110,
+                "rate": 1300,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1300,
+                "to": 1700,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1701,
+                "to": 2000,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "20 to 30",
+            "params": {
+              "min_dia": 20,
+              "max_dia": 30
+            },
+            "slabs": [
+              {
+                "from": 20,
+                "to": 30,
+                "rate": 5600,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5600,
+                "to": 6400,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6401,
+                "to": 7200,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "30 to 35",
+            "params": {
+              "min_dia": 30,
+              "max_dia": 35
+            },
+            "slabs": [
+              {
+                "from": 30,
+                "to": 35,
+                "rate": 5100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 5100,
+                "to": 5700,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5701,
+                "to": 6500,
+                "rate": 3.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "36 to 40",
+            "params": {
+              "min_dia": 36,
+              "max_dia": 40
+            },
+            "slabs": [
+              {
+                "from": 36,
+                "to": 40,
+                "rate": 4500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4500,
+                "to": 5000,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5000,
+                "to": 6000,
+                "rate": 3.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "40 to 45",
+            "params": {
+              "min_dia": 40,
+              "max_dia": 45
+            },
+            "slabs": [
+              {
+                "from": 40,
+                "to": 45,
+                "rate": 4300,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4300,
+                "to": 4900,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4901,
+                "to": 5600,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "46 to 50",
+            "params": {
+              "min_dia": 46,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 46,
+                "to": 50,
+                "rate": 4000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4000,
+                "to": 4500,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4501,
+                "to": 5000,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "50 to 55",
+            "params": {
+              "min_dia": 50,
+              "max_dia": 55
+            },
+            "slabs": [
+              {
+                "from": 50,
+                "to": 55,
+                "rate": 3800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3800,
+                "to": 4400,
+                "rate": 4,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4401,
+                "to": 5000,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "56 to 60",
+            "params": {
+              "min_dia": 56,
+              "max_dia": 60
+            },
+            "slabs": [
+              {
+                "from": 56,
+                "to": 60,
+                "rate": 3500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3500,
+                "to": 4900,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4001,
+                "to": 4500,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "60 to 64",
+            "params": {
+              "min_dia": 60,
+              "max_dia": 64
+            },
+            "slabs": [
+              {
+                "from": 60,
+                "to": 64,
+                "rate": 3100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 3100,
+                "to": 3600,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3601,
+                "to": 4000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "66 to 70",
+            "params": {
+              "min_dia": 66,
+              "max_dia": 70
+            },
+            "slabs": [
+              {
+                "from": 66,
+                "to": 70,
+                "rate": 2900,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2900,
+                "to": 3400,
+                "rate": 5.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3400,
+                "to": 3800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "70 to 75",
+            "params": {
+              "min_dia": 70,
+              "max_dia": 75
+            },
+            "slabs": [
+              {
+                "from": 70,
+                "to": 75,
+                "rate": 2700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2700,
+                "to": 3200,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3201,
+                "to": 3600,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "76 to 80",
+            "params": {
+              "min_dia": 76,
+              "max_dia": 80
+            },
+            "slabs": [
+              {
+                "from": 76,
+                "to": 80,
+                "rate": 2500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3000,
+                "rate": 5.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3001,
+                "to": 3409,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "80 to 85",
+            "params": {
+              "min_dia": 80,
+              "max_dia": 85
+            },
+            "slabs": [
+              {
+                "from": 80,
+                "to": 85,
+                "rate": 2200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2200,
+                "to": 2800,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2801,
+                "to": 3100,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "86 to 90",
+            "params": {
+              "min_dia": 86,
+              "max_dia": 90
+            },
+            "slabs": [
+              {
+                "from": 86,
+                "to": 90,
+                "rate": 2000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2000,
+                "to": 2500,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2501,
+                "to": 2800,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "90 to 95",
+            "params": {
+              "min_dia": 90,
+              "max_dia": 95
+            },
+            "slabs": [
+              {
+                "from": 90,
+                "to": 95,
+                "rate": 1800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1800,
+                "to": 2200,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2201,
+                "to": 2500,
+                "rate": 10.9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "96 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 96,
+                "to": 100,
+                "rate": 1700,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1700,
+                "to": 2000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2001,
+                "to": 2200,
+                "rate": 12,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "ABOVE",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1200,
+                "to": 1600,
+                "rate": 1200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1601,
+                "to": 1800,
+                "rate": 16,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner sheath(pressure extrusion)",
+        "variants": [
+          {
+            "name": "55.1 to 65",
+            "params": {
+              "min_dia": 55.1,
+              "max_dia": 65
+            },
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 65,
+                "rate": 1250,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1000,
+                "to": 1500,
+                "rate": 0.1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "65.1 to 80",
+            "params": {
+              "min_dia": 65.1,
+              "max_dia": 80
+            },
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 80,
+                "rate": 900,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 800,
+                "to": 1000,
+                "rate": 0.15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "81 and above",
+            "params": {
+              "min_dia": 81
+            },
+            "slabs": [
+              {
+                "from": 81,
+                "to": 999999,
+                "rate": 500,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "up to 50",
+            "params": {
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 1250,
+                "to": 1750,
+                "rate": 0.1,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1751,
+                "to": 2200,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1501,
+                "to": 2000,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1001,
+                "to": 1500,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 601,
+                "to": 800,
+                "rate": 0.3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Outer sheath (normal compound) for cable with round wire armouring",
+        "variants": [
+          {
+            "name": "101 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 101,
+                "to": 105,
+                "rate": 1700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1000,
+                "to": 1300,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1301,
+                "to": 1500,
+                "rate": 19,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "106 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 106,
+                "to": 110,
+                "rate": 1700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 900,
+                "to": 1100,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1100,
+                "to": 1300,
+                "rate": 19,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "20 to 30",
+            "params": {
+              "min_dia": 20,
+              "max_dia": 30
+            },
+            "slabs": [
+              {
+                "from": 20,
+                "to": 30,
+                "rate": 6500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4600,
+                "to": 5200,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5200,
+                "to": 5900,
+                "rate": 4,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "30 to 35",
+            "params": {
+              "min_dia": 30,
+              "max_dia": 35
+            },
+            "slabs": [
+              {
+                "from": 30,
+                "to": 35,
+                "rate": 6100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 4200,
+                "to": 4900,
+                "rate": 3.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4900,
+                "to": 5500,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "36 to 40",
+            "params": {
+              "min_dia": 36,
+              "max_dia": 40
+            },
+            "slabs": [
+              {
+                "from": 36,
+                "to": 40,
+                "rate": 6100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 4000,
+                "to": 4500,
+                "rate": 4,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4500,
+                "to": 5000,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "41 to 45",
+            "params": {
+              "min_dia": 41,
+              "max_dia": 45
+            },
+            "slabs": [
+              {
+                "from": 41,
+                "to": 45,
+                "rate": 4200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2900,
+                "to": 3300,
+                "rate": 5.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3300,
+                "to": 3800,
+                "rate": 6.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "46 to 50",
+            "params": {
+              "min_dia": 46,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 46,
+                "to": 50,
+                "rate": 4200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3000,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3000,
+                "to": 3500,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "50 to 55",
+            "params": {
+              "min_dia": 50,
+              "max_dia": 55
+            },
+            "slabs": [
+              {
+                "from": 50,
+                "to": 55,
+                "rate": 3800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2600,
+                "to": 3000,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3001,
+                "to": 3400,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "56 to 60",
+            "params": {
+              "min_dia": 56,
+              "max_dia": 60
+            },
+            "slabs": [
+              {
+                "from": 56,
+                "to": 60,
+                "rate": 3800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2200,
+                "to": 2600,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2601,
+                "to": 3000,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "61 to 65",
+            "params": {
+              "min_dia": 61,
+              "max_dia": 65
+            },
+            "slabs": [
+              {
+                "from": 61,
+                "to": 65,
+                "rate": 3100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 2000,
+                "to": 2500,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2501,
+                "to": 2800,
+                "rate": 11,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "66 to 70",
+            "params": {
+              "min_dia": 66,
+              "max_dia": 70
+            },
+            "slabs": [
+              {
+                "from": 66,
+                "to": 70,
+                "rate": 3100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1900,
+                "to": 2300,
+                "rate": 5.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2301,
+                "to": 2600,
+                "rate": 11.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "71 to 75",
+            "params": {
+              "min_dia": 71,
+              "max_dia": 75
+            },
+            "slabs": [
+              {
+                "from": 71,
+                "to": 75,
+                "rate": 2800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1800,
+                "to": 2200,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2201,
+                "to": 2500,
+                "rate": 12,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "76 to 80",
+            "params": {
+              "min_dia": 76,
+              "max_dia": 80
+            },
+            "slabs": [
+              {
+                "from": 76,
+                "to": 80,
+                "rate": 2800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1500,
+                "to": 1900,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1901,
+                "to": 2200,
+                "rate": 12,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "81 to 85",
+            "params": {
+              "min_dia": 81,
+              "max_dia": 85
+            },
+            "slabs": [
+              {
+                "from": 81,
+                "to": 85,
+                "rate": 2400,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1500,
+                "to": 1800,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1801,
+                "to": 2100,
+                "rate": 12,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "86 to 90",
+            "params": {
+              "min_dia": 86,
+              "max_dia": 90
+            },
+            "slabs": [
+              {
+                "from": 86,
+                "to": 90,
+                "rate": 2400,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1300,
+                "to": 1500,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1501,
+                "to": 1700,
+                "rate": 12,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "91 to 95",
+            "params": {
+              "min_dia": 91,
+              "max_dia": 95
+            },
+            "slabs": [
+              {
+                "from": 91,
+                "to": 95,
+                "rate": 2000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1200,
+                "to": 1600,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1601,
+                "to": 1800,
+                "rate": 18,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "96 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 96,
+                "to": 100,
+                "rate": 2000,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1100,
+                "to": 1300,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1301,
+                "to": 1500,
+                "rate": 18,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "ABOVE",
+            "params": {},
+            "slabs": [
+              {
+                "from": 850,
+                "to": 1100,
+                "rate": 16,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1101,
+                "to": 1300,
+                "rate": 20,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "3 (1/2) '' Extruder",
+    "schemes": [
+      {
+        "name": "Bedding",
+        "variants": [
+          {
+            "name": "15 to 20",
+            "params": {
+              "min_dia": 15,
+              "max_dia": 20
+            },
+            "slabs": [
+              {
+                "from": 15,
+                "to": 20,
+                "rate": 3100,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 3000,
+                "to": 3200,
+                "rate": 0.3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "20 to 25",
+            "params": {
+              "min_dia": 20,
+              "max_dia": 25
+            },
+            "slabs": [
+              {
+                "from": 20,
+                "to": 25,
+                "rate": 2200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2000,
+                "to": 2500,
+                "rate": 0.4,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above 25",
+            "params": {
+              "min_dia": 25
+            },
+            "slabs": [
+              {
+                "from": 1500,
+                "to": 2000,
+                "rate": 0.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Up to 15",
+            "params": {
+              "max_dia": 15
+            },
+            "slabs": [
+              {
+                "from": 4000,
+                "to": 4300,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Insulation",
+        "variants": [
+          {
+            "name": "120 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 120,
+                "to": 150,
+                "rate": 2900,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3000,
+                "rate": 0.8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "16 to 25",
+            "params": {
+              "min_dia": 16,
+              "max_dia": 25
+            },
+            "slabs": [
+              {
+                "from": 16,
+                "to": 25,
+                "rate": 9000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 7000,
+                "to": 8000,
+                "rate": 0.3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "185 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 185,
+                "to": 105,
+                "rate": 2200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2000,
+                "to": 2500,
+                "rate": 0.9,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1500,
+                "to": 2000,
+                "rate": 1.2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1000,
+                "to": 1500,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "35 to 50",
+            "params": {
+              "min_dia": 35,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 35,
+                "to": 50,
+                "rate": 5600,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5000,
+                "to": 6000,
+                "rate": 0.3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "70 to 95",
+            "params": {
+              "min_dia": 70,
+              "max_dia": 95
+            },
+            "slabs": [
+              {
+                "from": 70,
+                "to": 95,
+                "rate": 3900,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3500,
+                "to": 4500,
+                "rate": 0.4,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 8001,
+                "to": 12000,
+                "rate": 0.6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3001,
+                "to": 3500,
+                "rate": 1.2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2501,
+                "to": 3000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2001,
+                "to": 2500,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1501,
+                "to": 2000,
+                "rate": 2.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SIO-PAS -2",
+    "schemes": [
+      {
+        "name": "LV Cble Insulation (0- 3.3 KV)",
+        "variants": [
+          {
+            "name": "Cable",
+            "params": {},
+            "slabs": [
+              {
+                "from": 9001,
+                "to": 9500,
+                "rate": 2,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Cable",
+            "params": {},
+            "slabs": [
+              {
+                "from": 7001,
+                "to": 7500,
+                "rate": 2,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Cable",
+            "params": {},
+            "slabs": [
+              {
+                "from": 6001,
+                "to": 6500,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Cable",
+            "params": {},
+            "slabs": [
+              {
+                "from": 5000,
+                "to": 5500,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Cable",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1200,
+                "to": 1500,
+                "rate": 4,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Cable 70 to",
+            "params": {
+              "min_dia": 70,
+              "max_dia": 70
+            },
+            "slabs": [
+              {
+                "from": 70,
+                "to": 12,
+                "rate": 0,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 10001,
+                "to": 11000,
+                "rate": 2,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Cable 85 sq.mm",
+            "params": {
+              "min_dia": 85,
+              "max_dia": 85
+            },
+            "slabs": [
+              {
+                "from": 80001,
+                "to": 8500,
+                "rate": 2,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "For 6.6 KV 11KV Insulation",
+        "variants": []
+      },
+      {
+        "name": "6 Ext A. Insulation",
+        "variants": [
+          {
+            "name": "Up to 50",
+            "params": {
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 6000,
+                "to": 7000,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 7001,
+                "to": 7500,
+                "rate": 0.75,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 7501,
+                "to": 999999,
+                "rate": 7501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "70 to 95",
+            "params": {
+              "min_dia": 70,
+              "max_dia": 95
+            },
+            "slabs": [
+              {
+                "from": 70,
+                "to": 95,
+                "rate": 5400,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5000,
+                "to": 6000,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6001,
+                "to": 6500,
+                "rate": 0.75,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6501,
+                "to": 999999,
+                "rate": 6501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "120 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 120,
+                "to": 185,
+                "rate": 4300,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4000,
+                "to": 5000,
+                "rate": 0.06,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5001,
+                "to": 5500,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5501,
+                "to": 999999,
+                "rate": 5501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "225 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 225,
+                "to": 300,
+                "rate": 3800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3500,
+                "to": 4000,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4001,
+                "to": 4200,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4201,
+                "to": 999999,
+                "rate": 4201,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "400 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 400,
+                "to": 625,
+                "rate": 2700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3001,
+                "to": 3200,
+                "rate": 2.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3201,
+                "to": 999999,
+                "rate": 3201,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1000,
+                "to": 1200,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1201,
+                "to": 1300,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1301,
+                "to": 999999,
+                "rate": 1301,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner sheath (Pressure Extrusio",
+        "variants": [
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 800,
+                "to": 1000,
+                "rate": 0.1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "up to 56",
+            "params": {
+              "max_dia": 56
+            },
+            "slabs": [
+              {
+                "from": 1001,
+                "to": 1250,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "up to 57",
+            "params": {
+              "max_dia": 57
+            },
+            "slabs": [
+              {
+                "from": 1251,
+                "to": 999999,
+                "rate": 1251,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 65,
+                "rate": 850,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 700,
+                "to": 900,
+                "rate": 0.1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "55.1 to 66",
+            "params": {
+              "min_dia": 55.1,
+              "max_dia": 66
+            },
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 66,
+                "rate": 850,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 901,
+                "to": 1400,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "55.1 to 67",
+            "params": {
+              "min_dia": 55.1,
+              "max_dia": 67
+            },
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 67,
+                "rate": 850,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1401,
+                "to": 999999,
+                "rate": 1401,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 80,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 300,
+                "to": 800,
+                "rate": 0.15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "65.1 to 81",
+            "params": {
+              "min_dia": 65.1,
+              "max_dia": 81
+            },
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 81,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 801,
+                "to": 1000,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "65.1 to 82",
+            "params": {
+              "min_dia": 65.1,
+              "max_dia": 82
+            },
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 82,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1001,
+                "to": 999999,
+                "rate": 1001,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 81,
+                "to": 999999,
+                "rate": 400,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 400,
+                "to": 500,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "82 and above",
+            "params": {
+              "min_dia": 82
+            },
+            "slabs": [
+              {
+                "from": 82,
+                "to": 999999,
+                "rate": 501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "83 and above",
+            "params": {
+              "min_dia": 83
+            },
+            "slabs": [
+              {
+                "from": 83,
+                "to": 999999,
+                "rate": 601,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SIO-PLAS 1",
+    "schemes": [
+      {
+        "name": "6 Ext A. Insulation",
+        "variants": [
+          {
+            "name": "Up to 50",
+            "params": {
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 6000,
+                "to": 7000,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 7001,
+                "to": 7500,
+                "rate": 0.75,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 7501,
+                "to": 999999,
+                "rate": 7501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "70 to 95",
+            "params": {
+              "min_dia": 70,
+              "max_dia": 95
+            },
+            "slabs": [
+              {
+                "from": 70,
+                "to": 95,
+                "rate": 5400,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5000,
+                "to": 6000,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6001,
+                "to": 6500,
+                "rate": 0.75,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6501,
+                "to": 999999,
+                "rate": 6501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "120 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 120,
+                "to": 185,
+                "rate": 4300,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4000,
+                "to": 5000,
+                "rate": 0.06,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5001,
+                "to": 5500,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5501,
+                "to": 999999,
+                "rate": 5501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "225 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 225,
+                "to": 300,
+                "rate": 3800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3500,
+                "to": 4000,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4001,
+                "to": 4200,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4201,
+                "to": 999999,
+                "rate": 4201,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "400 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 400,
+                "to": 625,
+                "rate": 2700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3001,
+                "to": 3200,
+                "rate": 2.5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3201,
+                "to": 999999,
+                "rate": 3201,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1000,
+                "to": 1200,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1201,
+                "to": 1300,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1301,
+                "to": 999999,
+                "rate": 1301,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner sheath (Pressure Extrusio",
+        "variants": [
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 800,
+                "to": 1000,
+                "rate": 0.1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "up to 56",
+            "params": {
+              "max_dia": 56
+            },
+            "slabs": [
+              {
+                "from": 1001,
+                "to": 1250,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "up to 57",
+            "params": {
+              "max_dia": 57
+            },
+            "slabs": [
+              {
+                "from": 1251,
+                "to": 999999,
+                "rate": 1251,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 65,
+                "rate": 850,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 700,
+                "to": 900,
+                "rate": 0.1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "55.1 to 66",
+            "params": {
+              "min_dia": 55.1,
+              "max_dia": 66
+            },
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 66,
+                "rate": 850,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 901,
+                "to": 1400,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "55.1 to 67",
+            "params": {
+              "min_dia": 55.1,
+              "max_dia": 67
+            },
+            "slabs": [
+              {
+                "from": 55.1,
+                "to": 67,
+                "rate": 850,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1401,
+                "to": 999999,
+                "rate": 1401,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 80,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 300,
+                "to": 800,
+                "rate": 0.15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "65.1 to 81",
+            "params": {
+              "min_dia": 65.1,
+              "max_dia": 81
+            },
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 81,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 801,
+                "to": 1000,
+                "rate": 0.25,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "65.1 to 82",
+            "params": {
+              "min_dia": 65.1,
+              "max_dia": 82
+            },
+            "slabs": [
+              {
+                "from": 65.1,
+                "to": 82,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1001,
+                "to": 999999,
+                "rate": 1001,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 81,
+                "to": 999999,
+                "rate": 400,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 400,
+                "to": 500,
+                "rate": 0.2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "82 and above",
+            "params": {
+              "min_dia": 82
+            },
+            "slabs": [
+              {
+                "from": 82,
+                "to": 999999,
+                "rate": 501,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "83 and above",
+            "params": {
+              "min_dia": 83
+            },
+            "slabs": [
+              {
+                "from": 83,
+                "to": 999999,
+                "rate": 601,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "120mm inner sheath",
+        "variants": [
+          {
+            "name": "up to 15",
+            "params": {
+              "max_dia": 15
+            },
+            "slabs": [
+              {
+                "from": 11000,
+                "to": 16000,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 15.1,
+                "to": 25,
+                "rate": 13000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 10000,
+                "to": 13000,
+                "rate": 1,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 13001,
+                "to": 999999,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 25.1,
+                "to": 35,
+                "rate": 11000,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 8000,
+                "to": 11000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 35.1,
+                "to": 40,
+                "rate": 9000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6500,
+                "to": 9000,
+                "rate": 1.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 40.1,
+                "to": 45,
+                "rate": 7000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5000,
+                "to": 7000,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 45.1,
+                "to": 50,
+                "rate": 6000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4000,
+                "to": 6000,
+                "rate": 2.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 50.1,
+                "to": 999999,
+                "rate": 3000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3000,
+                "to": 5000,
+                "rate": 2.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "120mm-B) OUTER SHEATH",
+        "variants": [
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 6500,
+                "to": 8000,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 6500,
+                "to": 8000,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 15.1,
+                "to": 25,
+                "rate": 8000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5200,
+                "to": 6400,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5200,
+                "to": 6400,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 0.1,
+                "to": 35,
+                "rate": 7000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4500,
+                "to": 5600,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4500,
+                "to": 5600,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 35.1,
+                "to": 40,
+                "rate": 6000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3900,
+                "to": 4800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3900,
+                "to": 4800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 40.1,
+                "to": 4,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3000,
+                "to": 4000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3000,
+                "to": 4000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 45.1,
+                "to": 50,
+                "rate": 4800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2800,
+                "to": 3800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1,
+                "to": 999999,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2800,
+                "to": 3800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 50.1,
+                "to": 999999,
+                "rate": 2500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3500,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3500,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "150-MM-SHEATHING-Xq",
+    "schemes": [
+      {
+        "name": "150-MM-SHEATHING-Xq",
+        "variants": [
+          {
+            "name": "20 to 30",
+            "params": {
+              "min_dia": 20,
+              "max_dia": 30
+            },
+            "slabs": [
+              {
+                "from": 20,
+                "to": 30,
+                "rate": 8000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5600,
+                "to": 6400,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 6401,
+                "to": 7200,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "30 to 35",
+            "params": {
+              "min_dia": 30,
+              "max_dia": 35
+            },
+            "slabs": [
+              {
+                "from": 30,
+                "to": 35,
+                "rate": 7200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 5100,
+                "to": 5700,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 5701,
+                "to": 6500,
+                "rate": 3.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "36 to 40",
+            "params": {
+              "min_dia": 36,
+              "max_dia": 40
+            },
+            "slabs": [
+              {
+                "from": 36,
+                "to": 40,
+                "rate": 7200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4500,
+                "to": 5000,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 5000,
+                "to": 6000,
+                "rate": 3.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "40 to 45",
+            "params": {
+              "min_dia": 40,
+              "max_dia": 45
+            },
+            "slabs": [
+              {
+                "from": 40,
+                "to": 45,
+                "rate": 6200,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 4901,
+                "to": 5600,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "46 to 50",
+            "params": {
+              "min_dia": 46,
+              "max_dia": 50
+            },
+            "slabs": [
+              {
+                "from": 46,
+                "to": 50,
+                "rate": 6200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 4000,
+                "to": 4500,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 4501,
+                "to": 5000,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "50 to 55",
+            "params": {
+              "min_dia": 50,
+              "max_dia": 55
+            },
+            "slabs": [
+              {
+                "from": 50,
+                "to": 55,
+                "rate": 5500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3800,
+                "to": 4400,
+                "rate": 4,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 4401,
+                "to": 5000,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "56 to 60",
+            "params": {
+              "min_dia": 56,
+              "max_dia": 60
+            },
+            "slabs": [
+              {
+                "from": 56,
+                "to": 60,
+                "rate": 5500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3500,
+                "to": 4900,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 4001,
+                "to": 4500,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "60 to 64",
+            "params": {
+              "min_dia": 60,
+              "max_dia": 64
+            },
+            "slabs": [
+              {
+                "from": 60,
+                "to": 64,
+                "rate": 4500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3100,
+                "to": 3600,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 3601,
+                "to": 4000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "66 to 70",
+            "params": {
+              "min_dia": 66,
+              "max_dia": 70
+            },
+            "slabs": [
+              {
+                "from": 66,
+                "to": 70,
+                "rate": 4500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2900,
+                "to": 3400,
+                "rate": 5.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 3400,
+                "to": 3800,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 70,
+                "to": 75,
+                "rate": 4000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2700,
+                "to": 3200,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 3201,
+                "to": 3600,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "76 to 80",
+            "params": {
+              "min_dia": 76,
+              "max_dia": 80
+            },
+            "slabs": [
+              {
+                "from": 76,
+                "to": 80,
+                "rate": 4000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2500,
+                "to": 3000,
+                "rate": 5.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 3001,
+                "to": 3409,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "80 to 85",
+            "params": {
+              "min_dia": 80,
+              "max_dia": 85
+            },
+            "slabs": [
+              {
+                "from": 80,
+                "to": 85,
+                "rate": 3500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2200,
+                "to": 28,
+                "rate": 4.5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2801,
+                "to": 3100,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "86 to 90",
+            "params": {
+              "min_dia": 86,
+              "max_dia": 90
+            },
+            "slabs": [
+              {
+                "from": 86,
+                "to": 90,
+                "rate": 3500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2000,
+                "to": 2500,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2501,
+                "to": 2800,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "90 to 95",
+            "params": {
+              "min_dia": 90,
+              "max_dia": 95
+            },
+            "slabs": [
+              {
+                "from": 90,
+                "to": 95,
+                "rate": 2800,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1800,
+                "to": 2200,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2201,
+                "to": 2500,
+                "rate": 10.9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "96 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 96,
+                "to": 100,
+                "rate": 2800,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 1700,
+                "to": 200,
+                "rate": 0,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2001,
+                "to": 220,
+                "rate": 0,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "100 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 100,
+                "to": 105,
+                "rate": 2500,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2001,
+                "to": 2200,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "106 to",
+            "params": {},
+            "slabs": [
+              {
+                "from": 106,
+                "to": 110,
+                "rate": 2500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1300,
+                "to": 1700,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1701,
+                "to": 2000,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "ABOVE )10",
+            "params": {
+              "min_dia": 10
+            },
+            "slabs": [
+              {
+                "from": 12,
+                "to": 1600,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1601,
+                "to": 1800,
+                "rate": 16,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "PVC (R) DEPARTMENT",
+    "schemes": [
+      {
+        "name": "PVC (R) DEPARTMENT",
+        "variants": [
+          {
+            "name": "UP TO25",
+            "params": {
+              "max_dia": 25
+            },
+            "slabs": [
+              {
+                "from": 2000,
+                "to": 2500,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2501,
+                "to": 3000,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 3001,
+                "to": 999999,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 25.1,
+                "to": 40,
+                "rate": 2000,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1800,
+                "to": 2100,
+                "rate": 2,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2101,
+                "to": 2500,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2501,
+                "to": 999999,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 40.1,
+                "to": 50,
+                "rate": 1500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1200,
+                "to": 1500,
+                "rate": 3,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1501,
+                "to": 2000,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 2001,
+                "to": 999999,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 50.1,
+                "to": 60,
+                "rate": 1200,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1000,
+                "to": 1200,
+                "rate": 5,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1201,
+                "to": 1500,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1501,
+                "to": 999999,
+                "rate": 20,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 60.1,
+                "to": 70,
+                "rate": 1000,
+                "unit": "Rs_per_100mtr"
+              },
+              {
+                "from": 700,
+                "to": 900,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 901,
+                "to": 1200,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1201,
+                "to": 999999,
+                "rate": 25,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 70.1,
+                "to": 80,
+                "rate": 700,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 500,
+                "to": 700,
+                "rate": 6,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 701,
+                "to": 1000,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 1001,
+                "to": 999999,
+                "rate": 25,
+                "unit": "Rs_per_100mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 80.1,
+                "to": 90,
+                "rate": 500,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 400,
+                "to": 500,
+                "rate": 7,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 501,
+                "to": 700,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 701,
+                "to": 999999,
+                "rate": 30,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 701,
+                "to": 999999,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "above 90",
+            "params": {
+              "min_dia": 90
+            },
+            "slabs": [
+              {
+                "from": 350,
+                "to": 500,
+                "rate": 9,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 501,
+                "to": 700,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              },
+              {
+                "from": 701,
+                "to": 999999,
+                "rate": 35,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "HT-XLPE CABLES",
+    "schemes": [
+      {
+        "name": "HT-XLPE CABLES (With center & s",
+        "variants": [
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1000,
+                "to": 1500,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1501,
+                "to": 2000,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2001,
+                "to": 2400,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 800,
+                "to": 1200,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1201,
+                "to": 1600,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1601,
+                "to": 2000,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DRUM TWISTER IIIrd",
+    "schemes": [
+      {
+        "name": "Sheet1",
+        "variants": [
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1200,
+                "to": 1600,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1601,
+                "to": 2000,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Standard",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2001,
+                "to": 2400,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1100,
+                "to": 1600,
+                "rate": 8,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 1601,
+                "to": 2000,
+                "rate": 10,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          },
+          {
+            "name": "Above",
+            "params": {},
+            "slabs": [
+              {
+                "from": 2001,
+                "to": 2400,
+                "rate": 15,
+                "unit": "Rs_per_mtr"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

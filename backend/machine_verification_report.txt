@@ -1,0 +1,308 @@
+=== STARTING COMPREHENSIVE VERIFICATION ===
+1. Logging in as Admin...
+✔ Login Successful
+
+2. Fetching All Machines...
+✔ Found 42 Machines
+
+------------------------------------------------
+Checking Machine: [M1768131317819_4] 100  EXT. (ID: 5)
+  -> Using Scheme: Scheme for 100  EXT.
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317828_5] 120 EXT. (ID: 6)
+  -> Using Scheme: Scheme for 120 EXT.
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317933_16] 19 B (ID: 17)
+  -> Using Scheme: Scheme for 19 B
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317844_7] 2.5" EXT. (ID: 8)
+  -> Using Scheme: Scheme for 2.5" EXT.
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317853_8] 24 B ARM -1 (ID: 9)
+  -> Using Scheme: Scheme for 24 B ARM -1
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317862_9] 24 B ARM -2 (ID: 10)
+  -> Using Scheme: Scheme for 24 B ARM -2
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317922_15] 7 B (ID: 16)
+  -> Using Scheme: Scheme for 7 B
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317836_6] 80 EXT. (ID: 7)
+  -> Using Scheme: Scheme for 80 EXT.
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317870_10] ARM -6 (ID: 11)
+  -> Using Scheme: Scheme for ARM -6
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317881_11] ARM -7 (ID: 12)
+  -> Using Scheme: Scheme for ARM -7
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317892_12] ARM -8 (ID: 13)
+  -> Using Scheme: Scheme for ARM -8
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317903_13] BUNCHER (ID: 14)
+  -> Using Scheme: Scheme for BUNCHER
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317913_14] NEW BUNCHER (ID: 15)
+  -> Using Scheme: Scheme for NEW BUNCHER
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317790_3] SIO-PLAS 1 (ID: 4)
+  -> Using Scheme: Scheme for SIO-PLAS 1
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317714_0] Dcomp-72 (ID: 1)
+  -> Using Scheme: Scheme for Dcomp-72
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318038_23] CCV-2 (ID: 24)
+  -> Using Scheme: Scheme for CCV-2
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317993_22] SIO-PAS -2 (ID: 23)
+  -> Using Scheme: Scheme for SIO-PAS -2
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317967_19] CCV line 1 (ID: 20)
+  -> Using Scheme: Scheme for CCV line 1
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317975_20] CCV line 3 (ID: 21)
+  -> Using Scheme: Scheme for CCV line 3
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317983_21] CCV line 4 (ID: 22)
+  -> Using Scheme: Scheme for CCV line 4
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317727_1] 150mm/175mm sheathing machine extruder (ID: 2)
+  -> Using Scheme: Scheme for 150mm/175mm sheathing machine extruder
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317780_2] 3 (1/2) '' Extruder (ID: 3)
+  -> Using Scheme: Scheme for 3 (1/2) '' Extruder
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317942_17] Drum twister 1st & 4th (ID: 18)
+  -> Using Scheme: Scheme for Drum twister 1st & 4th
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131317956_18] Drum twister 3rd (ID: 19)
+  -> Using Scheme: Scheme for Drum twister 3rd
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318248_36] 120 mm cv line (ID: 37)
+  -> Using Scheme: Scheme for 120 mm cv line
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318058_24] 2 1/2'' cv machine (ID: 25)
+  -> Using Scheme: Scheme for 2 1/2'' cv machine
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318070_25] 20'' core R/W machine (ID: 26)
+  -> Using Scheme: Scheme for 20'' core R/W machine
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318099_27] 24 three head/ 24h braiding/24 V braiding machine (ID: 28)
+  -> Using Scheme: Scheme for 24 three head/ 24h braiding/24 V braiding machine
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318278_38] 30 BOBIN II (ID: 39)
+  -> Using Scheme: Scheme for 30 BOBIN II
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318293_39] 30 BOBIN III (ID: 40)
+  -> Using Scheme: Scheme for 30 BOBIN III
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318184_32] 36 H braiding M/C (ID: 33)
+  -> Using Scheme: Scheme for 36 H braiding M/C
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318304_40] 36'' laying (ID: 41)
+  -> Using Scheme: Scheme for 36'' laying
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318231_35] 4 (1/2)''/ 6''rubber extruder (ID: 36)
+  -> Using Scheme: Scheme for 4 (1/2)''/ 6''rubber extruder
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318268_37] 6 bob m/c (rubber) (ID: 38)
+  -> Using Scheme: Scheme for 6 bob m/c (rubber)
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318087_26] 80mm machine (off set type printing machine) (ID: 27)
+  -> Using Scheme: Scheme for 80mm machine (off set type printing machine)
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318138_29] A-17(I), A-17(II),A(III), henrich single wire intermidiate copper wire drawing m/c (ID: 30)
+  -> Using Scheme: Scheme for A-17(I), A-17(II),A(III), henrich single wire intermidiate copper wire drawing m/c
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318317_41] Jet printing machine at rewinding machine (78'' & 102'') (ID: 42)
+  -> Using Scheme: Scheme for Jet printing machine at rewinding machine (78'' & 102'')
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318210_34] PLCV line machine (ID: 35)
+  -> Using Scheme: Scheme for PLCV line machine
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318166_31] Rubber cable rewinding m/c (54''-I/54''-II/78''?S102''/130''R/W) (ID: 32)
+  -> Using Scheme: Scheme for Rubber cable rewinding m/c (54''-I/54''-II/78''?S102''/130''R/W)
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318197_33] Tapping M/C of rubber cables (PLCV WAY) (ID: 34)
+  -> Using Scheme: Scheme for Tapping M/C of rubber cables (PLCV WAY)
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318150_30] Vulcanisation chamber (ID: 31)
+  -> Using Scheme: Scheme for Vulcanisation chamber
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+------------------------------------------------
+Checking Machine: [M1768131318121_28] wardwelll braiding m/c (16-I,16-II,24-I,24-II &winders) (ID: 29)
+  -> Using Scheme: Scheme for wardwelll braiding m/c (16-I,16-II,24-I,24-II &winders)
+  -> Using Variant: Dia 0-25mm
+  ✔ Calculation SUCCESS
+  -> Total Incentive: 450
+
+================================================
+SUMMARY:
+Total Machines: 42
+✔ Fully Functional: 42
+⚠ No Config/Skipped: 0
+❌ Failures: 0
+================================================

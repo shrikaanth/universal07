@@ -1,0 +1,152 @@
+================================================================================
+ANALYZING MASTER_DETAILS.XLSX
+================================================================================
+
+Sheets: ['CABLE DIVISION', 'CAPACITOR DIVISION', 'Incentive Module Status']
+
+
+============================================================
+Sheet: CABLE DIVISION
+============================================================
+Dimensions: 633 rows x 32 columns
+
+First 5 rows:
+Row 1: ('Division', 'Plant / Department', 'Section', 'Level-3 Approver-HR \n(A)', 'Level-3 Approver-HR \n(B)', 'Level -2 Approver\n (A)', 'Level -2 Approver\n (B)', 'Level -2 Approver\n (C)', 'Level -1 Approver\n(A)', 'Level -1 Approver\n(B)', 'Level -1 Approver\n(C)', 'SHIFT INCHARGE-1', 'SHIFT INCHARGE-2', 'SHIFT INCHARGE-3', 'SHIFT INCHARGE-4', 'SHIFT INCHARGE-5', 'SHIFT INCHARGE-6', 'SHIFT INCHARGE-7', 'Machine name', 'Category', 'Size change over', 'Schemes', 'Normal / Base \nProduction', 'Slab-1', 'Slab-2', 'Slab-3', 'Note', 'Department H.O.D (Name &  Sign)', 'Contact No. HOD', 'Department Incharge Person(Name &Sign)', 'Contact No. Incharge', 'Incentive Incharge (Name & Sign)')
+Row 2: ('Cables', 'Compound Plant ', 'COMPOUNDING', ' Shashikant', None, ' DK Yadav', ' Vikram Singh', ' B P yadav', ' Devajyoti \n( 003512)', None, None, 'Shubham Pandey\n(070715)', ' Pradeep Sharma\n(003633)', None, None, None, None, None, 'Dcomp-72', None, 'seprate', None, None, None, None, None, None, None, None, None, None, None)
+Row 3: ('Cables', 'Old Plant', 'PVC,ARMORING, REWINDING', ' Shashikant', None, ' DK Yadav', ' Vikram Singh', ' B P yadav', ' Santosh Singh', ' Manoj Chauhan', ' Rajesh', ' Sarad', ' Satyam', ' Nihal', ' Ashish', 'Arun', ' Afjal', ' Dilip', '150mm/175mm sheathing machine extruder', 'Inner sheath', ' all machines 150mm &175 mm and all rewinding machines  with category are convert to each other', '20 to 30 mm', '5600-6400', '5600-6400 mtr @Rs.2.00', '6401-7200 mtr @Rs.3.00', '7201 mtsr @Rs.4.50', 'Note:  Rs. 15.00 to be given for complete size change in 2.5 hrs.', None, None, None, None, None)
+Row 4: ('Cables', 'Old Plant', 'PVC,ARMORING, REWINDING', ' Shashikant', None, ' DK Yadav', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '30 to 35 mm', '5100-5700', '5100-5700 mtr @Rs.3.00', '5701-6500 mtr @Rs.3.50', '6501 mtsr @Rs.5.00', None, None, None, None, None, None)
+Row 5: ('Cables', 'Old Plant', 'PVC,ARMORING, REWINDING', ' Shashikant', None, ' DK Yadav', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '36 to 40', '4500-5000', '4500-5000 mtr @Rs.3.00', '5000-6000 mtr @Rs.3.50', '6001 mtsr @Rs.5.50', None, None, None, None, None, None)
+
+
+============================================================
+Sheet: CAPACITOR DIVISION
+============================================================
+Dimensions: 34 rows x 6 columns
+
+First 5 rows:
+Row 1: ('Division', 'Section', 'Departmnt ', 'machine name ', 'category', 'Sub category')
+Row 2: ('Capacitor', None, 'Winding & casing', 'Clamping', 'HT without fuse &LT', 'upto 12 elements')
+Row 3: (None, None, None, None, None, '13 to 21 elements')
+Row 4: (None, None, None, None, 'HT burried fuse &LT', 'upto 20 elements')
+Row 5: (None, None, None, None, None, 'above 20 element')
+
+
+============================================================
+Sheet: Incentive Module Status
+============================================================
+Dimensions: 19 rows x 8 columns
+
+First 5 rows:
+Row 1: ('Incentive Module', None, None, None, None, None, None, None)
+Row 2: ('Division', 'Department', 'Implementation', 'Machine masters creation ', 'Report Creation', 'Testing from NCL', 'Training to UCL Team', 'Final Status')
+Row 3: ('Cable', 'Armouring', None, None, None, None, None, None)
+Row 4: (None, 'MVC', None, None, None, None, None, None)
+Row 5: (None, 'Compounding  ', None, None, None, None, None, None)
+
+
+================================================================================
+ANALYZING USERLOGIN-SECTION WISE SUPERVISOR LIST.XLSX
+================================================================================
+
+Sheets: ['Portal Login', 'New']
+
+
+============================================================
+Sheet: Portal Login
+============================================================
+Dimensions: 21 rows x 38 columns
+
+First 5 rows:
+Row 1: (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+Row 2: (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+Row 3: (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+Row 4: ('Plant', 'SECTION', 'P.S.', 'H.O.D', None, 'D.H.O.D.', 'SHIFT INCHARGES', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+Row 5: (None, None, '2nd Varification', 'Ist varification', None, None, 'incentive making', None, None, None, None, None, None, None, None, 'MACHINES', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+
+
+============================================================
+Sheet: New
+============================================================
+Dimensions: 1 rows x 1 columns
+
+First 5 rows:
+
+
+================================================================================
+ANALYZING EMPLOYEEMASTER.XLSX
+================================================================================
+
+Sheets: ['Staff_Employee', 'Operator_Employee']
+
+
+============================================================
+Sheet: Staff_Employee
+============================================================
+Dimensions: 56 rows x 10 columns
+
+First 5 rows:
+Row 1: ('S.No.', 'Employee Code', 'Full Name', 'First Name', 'Last Name', 'Deisgnation', 'Department', 'Reporting Manager', 'Employee Email ID', 'Employee Conatct No.')
+Row 2: (None, None, 'Mr. Mahesh Singh', None, None, None, None, None, None, None)
+Row 3: (None, None, 'Mr. Pijus Mandal', None, None, None, None, None, None, None)
+Row 4: (None, None, 'Mr. Manoj Shukla', None, None, None, None, None, None, None)
+Row 5: (None, None, 'Mr. Manoj Agarwal', None, None, None, None, None, None, None)
+
+
+============================================================
+Sheet: Operator_Employee
+============================================================
+Dimensions: 8 rows x 8 columns
+
+First 5 rows:
+Row 1: ('S.No.', 'Employee Code', 'Full Name', 'First Name', 'Last Name', 'Deisgnation', 'Department', 'Reporting Manager')
+Row 2: (None, None, None, None, None, None, None, None)
+Row 3: (None, None, None, None, None, None, None, None)
+Row 4: (None, None, None, None, None, None, None, None)
+Row 5: (None, None, None, None, None, None, None, None)
+
+
+================================================================================
+ANALYZING INCENTIVE_SCHEME-1.XLSX
+================================================================================
+
+Sheets: ['120mm inner sheath', '120mm-B) OUTER SHEATH', '6 Ext Outer Sheath Unarmoured C', 'For 6.6 KV 11KV Insulation', '6 Ext B Bedding', 'Outer Sheath(special compund)', 'Outer sheath (Unarmoured Cable)', '150-MM-SHEATHING-Xq ', '150-mm shathing line-AINNE', '150-mm shathing line-AOuer', '6 Ext A. Insulation', 'Inner sheath (Pressure Extrusio', '6 Ext C Outer sheath', 'RevisedIncentiveSchemefor3.5A ', 'Revised Incentive scheme for 6 ', 'PVC (R) DEPARTMENT', 'RevisedIncentiveSchemefor3.5B', 'RevisedIncentiveSchemefor3.5C', 'INCENTIVE SCHEME FOR PVCR A,B', 'Outer Sheath (Normal Compound) ', 'Inner sheath( Pressure Extrusio', 'OUTER EHEATH (Normal compound )', "Incentive Scheme's", 'LUNIKUL CABLE, MVC PLANI Incent', 'HT-XLPE CABLES (With center & s', 'A--FOR LV CABLES More file', 'REVISED INCENTIVE SCHEME FOR LA', 'Sheet1']
+
+
+============================================================
+Sheet: 120mm inner sheath
+============================================================
+Dimensions: 10 rows x 15 columns
+
+First 5 rows:
+Row 1: ('120 mm ---  A) INNER SHEATH', None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+Row 2: ('S.N.', 'CABLE DIAMETER IN MM', 'TARGET PRODUCTION DIETER', 'BASE  1', 'INCENTIVE BASE IN METER\nRate               BASE  2\nPer 100 mtr.', None, None, 'Rate\nPer 100 mtr.', None, None, None, None, None, None, None)
+Row 3: (None, 'up to 15', 14000, '11000 TO 16000', 'Rs.1.00', '=CONCATENATE(D3," mtr ",E3)', '16001 AND ABOVE', 'Rs.2.00', '=CONCATENATE(G3," mtr ",H3)', None, None, None, None, None, None)
+Row 4: (2, '15.1 to 25', 13000, '10000 TO 13000', 'Rs.1.00', '=CONCATENATE(D4," mtr ",E4)', '13O01AN D ABOVE', 'Rs.2.00', '=CONCATENATE(G4," mtr ",H4)', None, None, None, None, None, None)
+Row 5: (3, '25.1 to 35', 11000, '8000 TO 11000', 'Rs.1.50', '=CONCATENATE(D5," mtr ",E5)', '11001 AND ABOVE', 'Rs.2.00', '=CONCATENATE(G5," mtr ",H5)', None, None, None, None, None, None)
+
+
+============================================================
+Sheet: 120mm-B) OUTER SHEATH
+============================================================
+Dimensions: 12 rows x 10 columns
+
+First 5 rows:
+Row 1: ('120mm-B) OUTER SHEATH (ARMOURED CABLE)', None, None, None, None, None, None, None, None, None)
+Row 2: ('S.N.', None, "CABLE DIAMETER IN'MM", 'TARGET PRODUCTION METER', 'INCENTIVE BASE IN METER', None, None, None, None, None)
+Row 3: (None, None, None, None, 'BASE  1', 'Rate\nPer 100 mtr:', None, 'BASE   2', 'Rate\nPer 100 mtr.', None)
+Row 4: (1, None, 'Up to 15', 10000, '6500 TO 8000', 'Rs.3.00', '=CONCATENATE(E4," mtr ",F4)', '8001 AND ABOVE', 'Rs.4.00', '=CONCATENATE(G4," mtr ",I4)')
+Row 5: (None, 2, '15.1  to 25', 8000, '5200 TO 6400', 'Rs.6.00', '=CONCATENATE(E5," mtr ",F5)', '6401 AND ABOVE', 'Rs.8.00', '=CONCATENATE(G5," mtr ",I5)')
+
+
+============================================================
+Sheet: 6 Ext Outer Sheath Unarmoured C
+============================================================
+Dimensions: 33 rows x 6 columns
+
+First 5 rows:
+Row 1: ('6 Ext Outer Sheath Unarmoured Cable with Normal & Special Compound', None, None, None, None, None)
+Row 2: ('S. No.', 'Cable dia in mm', 'Normal Production In Meter', 'Incentive base in Meter', 'Incentive rate (Rs/100 M.)', None)
+Row 3: (1, 'Up to 25 mm', 1700, 1700, 3, '=CONCATENATE(D3," mtr "," Rs ",E3)')
+Row 4: (None, None, 1700, '2001 and above', 4, '=CONCATENATE(D4," mtr "," Rs ",E4)')
+Row 5: (2, '25.1 to 35 mm', 1300, '1200 to 1500', 5, '=CONCATENATE(D5," mtr "," Rs ",E5)')
+
