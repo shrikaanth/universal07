@@ -14,7 +14,7 @@ const authenticateToken = async (req, res, next) => {
             });
         }
 
-        jwt.verify(token, process.env.JWT_SECRET, async (err, decoded) => {
+        jwt.verify(token, process.env.JWT_SECRET || 'super_secret_jwt_key_For_Universal_Cables_2025', async (err, decoded) => {
             if (err) {
                 return res.status(403).json({
                     success: false,

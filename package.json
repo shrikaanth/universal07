@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "mysql2": "^3.16.2"
+  }
+}

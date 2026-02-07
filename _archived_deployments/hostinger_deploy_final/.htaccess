@@ -1,0 +1,20 @@
+# Universal Cables Incentive System - Hostinger .htaccess
+# This file helps with Node.js app routing on Hostinger
+
+# Tell Hostinger this is a Node.js application
+PassengerEnabled On
+PassengerAppType node
+PassengerStartupFile server.js
+
+# If using shared hosting without Passenger, try these rules:
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Handle API requests
+    RewriteRule ^api/(.*)$ http://localhost:3000/api/$1 [P,L]
+    
+    # For React Router - serve index.html for all non-file requests
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . /index.html [L]
+</IfModule>

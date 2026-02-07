@@ -9,7 +9,7 @@ async function fixAndImport() {
     const connection = await mysql.createConnection({
         host: process.env.DB_HOST || 'localhost',
         user: process.env.DB_USER || 'root',
-        password: process.env.DB_PASSWORD !== undefined ? process.env.DB_PASSWORD : 'password123',
+        password: process.env.DB_PASSWORD !== undefined ? process.env.DB_PASSWORD : '',
         database: process.env.DB_NAME || 'universal_cables_incentive',
         multipleStatements: true
     });

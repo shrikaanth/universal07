@@ -1,0 +1,22 @@
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# Handle API requests - proxy to Node.js on port 5001
+RewriteCond %{REQUEST_URI} ^/api
+RewriteRule ^api/(.*) http://127.0.0.1:5001/api/$1 [P,L]
+
+# Serve static files if they exist
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Fallback to index.html for React Router (SPA)
+RewriteRule ^ index.html [L]
+
+# Passenger Configuration for Node.js
+PassengerAppRoot /home/u109567155/domains/whitesmoke-cattle-281594.hostingersite.com/public_html
+PassengerAppType node
+PassengerStartupFile server.js
+PassengerNodejs /opt/alt/alt-nodejs22/root/bin/node
+PassengerBaseURI /

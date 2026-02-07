@@ -1,0 +1,23 @@
+# =====================================================
+# CORRECT .env FILE FOR HOSTINGER
+# =====================================================
+# Copy this content to your .env file on Hostinger
+# IMPORTANT: Change DB_HOST from 127.0.0.1 to localhost
+# =====================================================
+
+NODE_ENV=production
+PORT=5001
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=u109567155_helloworld
+DB_PASSWORD=Shri9424@#
+DB_NAME=u109567155_hello
+JWT_SECRET=super_secret_jwt_key_For_Universal_Cables_2025!
+JWT_EXPIRES_IN=24h
+CORS_ORIGIN=https://whitesmoke-cattle-281594.hostingersite.com
+
+# =====================================================
+# KEY CHANGE: DB_HOST=localhost (not 127.0.0.1)
+# =====================================================
+
+

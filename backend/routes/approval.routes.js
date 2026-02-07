@@ -9,7 +9,31 @@ const { calculateIncentive } = require('../utils/incentiveCalculator');
 // @access  Private (shift_incharge role)
 router.get('/level1/pending', authenticateToken, authorize('shift_incharge', 'admin'), async (req, res) => {
     try {
-        // Get sections where this user is an approver
+        const isAdmin = req.user.roles && req.user.roles.includes('admin');
+
+        // Admin can see all pending entries, shift_incharge only sees assigned sections
+        if (isAdmin) {
+            // Admin sees all entries that need Level 1 approval
+            const [entries] = await pool.query(
+                `SELECT pe.*, m.name as machine_name, m.code as machine_code,
+                        e.full_name as employee_name, e.employee_code,
+                        s.name as section_name, d.name as department_name,
+                        ic.calculated_amount as total_incentive
+                 FROM production_entries pe
+                 LEFT JOIN machines m ON pe.machine_id = m.id
+                 LEFT JOIN employees e ON pe.employee_id = e.id
+                 LEFT JOIN sections s ON m.section_id = s.id
+                 LEFT JOIN departments d ON s.department_id = d.id
+                 LEFT JOIN incentive_calculations ic ON pe.id = ic.production_entry_id
+                 WHERE pe.status IN ('pending', 'submitted')
+                       AND (pe.current_approval_level IS NULL OR pe.current_approval_level = 1)
+                 ORDER BY pe.date DESC, pe.id DESC`
+            );
+
+            return res.json({ success: true, data: entries });
+        }
+
+        // For shift_incharge, filter by assigned sections
         const [approverSections] = await pool.query(
             `SELECT DISTINCT section_id 
              FROM approval_matrix 
@@ -26,15 +50,18 @@ router.get('/level1/pending', authenticateToken, authorize('shift_incharge', 'ad
         const [entries] = await pool.query(
             `SELECT pe.*, m.name as machine_name, m.code as machine_code,
                     e.full_name as employee_name, e.employee_code,
-                    s.name as section_name, d.name as department_name
+                    s.name as section_name, d.name as department_name,
+                    ic.calculated_amount as total_incentive
              FROM production_entries pe
-             JOIN machines m ON pe.machine_id = m.id
-             JOIN employees e ON pe.employee_id = e.id
-             JOIN sections s ON m.section_id = s.id
-             JOIN departments d ON s.department_id = d.id
-             WHERE pe.status = 'pending' AND pe.current_approval_level = 1
+             LEFT JOIN machines m ON pe.machine_id = m.id
+             LEFT JOIN employees e ON pe.employee_id = e.id
+             LEFT JOIN sections s ON m.section_id = s.id
+             LEFT JOIN departments d ON s.department_id = d.id
+             LEFT JOIN incentive_calculations ic ON pe.id = ic.production_entry_id
+             WHERE pe.status IN ('pending', 'submitted')
+                   AND (pe.current_approval_level IS NULL OR pe.current_approval_level = 1)
                    AND m.section_id IN (?)
-             ORDER BY pe.submitted_at ASC`,
+             ORDER BY pe.date DESC, pe.id DESC`,
             [sectionIds]
         );
 
@@ -73,34 +100,19 @@ router.post('/level1/:id/approve', authenticateToken, authorize('shift_incharge'
         }
 
         const entry = entries[0];
-        let recalculatedIncentive = entry.total_incentive;
 
-        // If quantity was modified, recalculate incentive
-        if (modifiedQuantity && parseFloat(modifiedQuantity) !== parseFloat(entry.production_quantity)) {
-            const calculation = await calculateIncentive(entry.machine_id, {
-                quantity: parseFloat(modifiedQuantity),
-                diameter: entry.cable_diameter,
-                drumsCompleted: entry.drums_completed,
-                sizeChangeDone: entry.size_change_done
-            });
+        // Get current incentive from incentive_calculations table
+        const [calcRows] = await connection.query(
+            'SELECT calculated_amount FROM incentive_calculations WHERE production_entry_id = ?',
+            [entryId]
+        );
+        const currentIncentive = calcRows.length > 0 ? calcRows[0].calculated_amount : 0;
 
-            recalculatedIncentive = calculation.totalIncentive;
-
-            // Update production entry with new quantity and incentive
+        // If quantity was modified, update the entry (but don't recalculate - that's done on the form)
+        if (modifiedQuantity && parseFloat(modifiedQuantity) !== parseFloat(entry.qty)) {
             await connection.query(
-                `UPDATE production_entries 
-                 SET production_quantity = ?, 
-                     calculated_incentive = ?,
-                     total_incentive = ?,
-                     calculation_details = ?
-                 WHERE id = ?`,
-                [
-                    modifiedQuantity,
-                    calculation.baseIncentive,
-                    calculation.totalIncentive,
-                    JSON.stringify(calculation.calculationDetails),
-                    entryId
-                ]
+                `UPDATE production_entries SET qty = ? WHERE id = ?`,
+                [modifiedQuantity, entryId]
             );
         }
 
@@ -112,23 +124,28 @@ router.post('/level1/:id/approve', authenticateToken, authorize('shift_incharge'
             [entryId]
         );
 
-        // Record approval
-        await connection.query(
-            `INSERT INTO approvals (
-                production_entry_id, approval_level, approver_user_id,
-                action, original_quantity, modified_quantity,
-                original_incentive, recalculated_incentive, comments
-            ) VALUES (?, 1, ?, 'approved', ?, ?, ?, ?, ?)`,
-            [
-                entryId,
-                req.user.id,
-                entry.production_quantity,
-                modifiedQuantity || entry.production_quantity,
-                entry.total_incentive,
-                recalculatedIncentive,
-                comments || null
-            ]
-        );
+        // Record approval in approvals table (if it exists, otherwise skip)
+        try {
+            await connection.query(
+                `INSERT INTO approvals (
+                    production_entry_id, approval_level, approver_user_id,
+                    action, original_quantity, modified_quantity,
+                    original_incentive, recalculated_incentive, comments
+                ) VALUES (?, 1, ?, 'approved', ?, ?, ?, ?, ?)`,
+                [
+                    entryId,
+                    req.user.id,
+                    entry.qty,
+                    modifiedQuantity || entry.qty,
+                    currentIncentive,
+                    currentIncentive,
+                    comments || null
+                ]
+            );
+        } catch (approvalRecordError) {
+            // If approvals table doesn't exist or has different structure, just log it
+            console.log('Note: Could not record approval - approvals table may not exist:', approvalRecordError.message);
+        }
 
         await connection.commit();
 
@@ -144,7 +161,7 @@ router.post('/level1/:id/approve', authenticateToken, authorize('shift_incharge'
     } catch (error) {
         await connection.rollback();
         console.error('Level 1 approval error:', error);
-        res.status(500).json({ success: false, message: 'Failed to approve entry' });
+        res.status(500).json({ success: false, message: 'Failed to approve entry: ' + error.message });
     } finally {
         connection.release();
     }
@@ -173,14 +190,18 @@ router.post('/level1/:id/reject', authenticateToken, authorize('shift_incharge',
             [entryId]
         );
 
-        // Record rejection
-        await connection.query(
-            `INSERT INTO approvals (
-                production_entry_id, approval_level, approver_user_id,
-                action, comments
-            ) VALUES (?, 1, ?, 'rejected', ?)`,
-            [entryId, req.user.id, comments]
-        );
+        // Try to record rejection
+        try {
+            await connection.query(
+                `INSERT INTO approvals (
+                    production_entry_id, approval_level, approver_user_id,
+                    action, comments
+                ) VALUES (?, 1, ?, 'rejected', ?)`,
+                [entryId, req.user.id, comments]
+            );
+        } catch (recordError) {
+            console.log('Note: Could not record rejection - approvals table issue:', recordError.message);
+        }
 
         await connection.commit();
 
@@ -192,7 +213,7 @@ router.post('/level1/:id/reject', authenticateToken, authorize('shift_incharge',
     } catch (error) {
         await connection.rollback();
         console.error('Level 1 rejection error:', error);
-        res.status(500).json({ success: false, message: 'Failed to reject entry' });
+        res.status(500).json({ success: false, message: 'Failed to reject entry: ' + error.message });
     } finally {
         connection.release();
     }

@@ -1,0 +1,339 @@
+Machine: 120 MM SHEATHING LINE
+Module: Cables | Old Plant | PVC,ARMORING, REWINDING
+Category: Inner Sheath
+15.1 to 25 13000 10000 TO 13000 mtr Rs.1.00 13001 AND ABOVE mtr Rs.2.00
+25.1 to 35 11000 8000 TO 11000 mtr Rs.1.50 11001 AND ABOVE mtr Rs.2.00
+35.1 to 40 9000 6500 TO 9000 mtr Rs.1.50 9001 AND ABOVE mtr Rs.2.00
+40.1 to 45 7000 5000 TO 7000 mtr Rs 2.00 7001 AND ABOVE mtr Rs.3.00
+45.1 to 50 6000 4000 TO 6000 mtr Rs 2.50 6001 AND ABOVE mtr Rs.3.50
+50.1 and above 5000 3000 TO 5000 mtr Rs 2.50 5001 AND ABOVE mtr Rs.3.50
+up to 15 14000 11000 TO 16000 mtr Rs.1.00 16001 AND ABOVE mtr Rs.2.00
+
+Category: Outer sheath(Armoured cable)
+15.1 to 25 8000 5200 TO 6400 mtr Rs.6.00 6401 TO ABOVE mtr Rs.8.00
+25.1 to 35 7000 4500 TO 5600 mtr Rs.6.00 5601 TO ABOVE mtr Rs.8.00
+35.1 to 40 6000 3900 TO 4800 mtr Rs.7.00 4801 TO ABOVE mtr Rs.9.00
+40.1 to 45 5000 3000 TO 4000 mtr Rs 7.00 4001 TO ABOVE mtr Rs 9.00
+45.1 to 50 4800 2800 TO 3800 mtr Rs 7.00 3801 TO ABOVE mtr Rs 9.00
+50.1 and above 4500 2500 TO 3500 mtr Rs 8.00 3501 TO ABOVE mtr Rs 10.00
+Up to 15 10000 6500 TO 8000 mtr Rs.3.00 8001 TO ABOVE mtr Rs.4.00
+
+Machine: 150mm/175mm sheathing machine extruder
+Category: INNER SHEATH WITH ZHFR COMPOUND
+31 to 40 3000 2000-2700@Rs.6.00Per 100 mtr. 2701 and above@Rs.10.00 Per 100 mtr.
+41 to 50 2500 1800-2500@Rs.7.00Per 100 mtr. 2501 and above@Rs.12.00 Per 100 mtr.
+51 to 60 2000 1600-2000@Rs.8.00Per 100 mtr. 2001 andabove@Rs.14.00 Per 100 mtr.
+61 to 70 1800 1400-1900@Rs.8.00Per 100 mtr. 1901 and above@Rs.14.00 Per 100 mtr.
+71 to 80 1600 1500-1800@Rs.9.00Per 100 mtr. 1801 and above@Rs.16.00 Per 100 mtr.
+81 to 90 1500 1400-1700@Rs.9.00Per 100 mtr. 1701 and above@Rs.16.00 Per 100 mtr.
+91 to 100 1400 1300-1600@Rs.10.00Per 100 mtr. 1601 and above@Rs.16.00 Per 100 mtr.
+Up to 30 3500 3000-3800@Rs.6.00Per 100 mtr. 3801 and above@Rs.8.00 Per 100 mtr.
+
+Category: Inner sheath
+100 to 105 1600-2000 1600-2000 mtr @Rs.7.00 2001-2200 mtr @Rs.15.00 2201 mtsr @Rs.18.00
+106 to 110 1300-1700 1300-1700 mtr @Rs.7.00 1701-2000 mtr @Rs.15.00 2001 mtsr @Rs.22.00
+20 to 30 5600-6400 5600-6400 mtr @Rs.2.00 6401-7200 mtr @Rs.3.00 7201 mtsr @Rs.4.50
+30 to 35 5100-5700 5100-5700 mtr @Rs.3.00 5701-6500 mtr @Rs.3.50 6501 mtsr @Rs.5.00
+36 to 40 4500-5000 4500-5000 mtr @Rs.3.00 5000-6000 mtr @Rs.3.50 6001 mtsr @Rs.5.50
+40 to 45 4300-4900 4300-4900 mtr @Rs.3.00 4901-5600 mtr @Rs.4.50 5601 mtsr @Rs.6.50
+46 to 50 4000-4500 4000-4500 mtr @Rs.3.00 4501-5000 mtr @Rs.5.00 5001 mtsr @Rs.7.00
+50 to 55 3800-4400 3800-4400 mtr @Rs.4.00 4401-5000 mtr @Rs.5.00 5001 mtsr @Rs.7.50
+56 to 60 3500-4900 3500-4900 mtr @Rs.4.50 4001-4500 mtr @Rs.6.00 4501 mtsr @Rs.8.00
+60 to 64 3100-3600 3100-3600 mtr @Rs.5.00 3601-4000 mtr @Rs.7.00 4001 mtsr @Rs.9.00
+66 to 70 2900-3400 2900-3400 mtr @Rs.5.50 3400-3800 mtr @Rs.7.00 3801 mtsr @Rs.10.00
+70 to 75 2700-3200 2700-3200 mtr @Rs.5.00 3201-3600 mtr @Rs.7.00 3601 mtsr @Rs.12.00
+76 to 80 2500-3000 2500-3000 mtr @Rs.5.50 3001-3409 mtr @Rs.8.00 3401 mtsr @Rs.12.00
+80 to 85 2200-2800 2200-2800 mtr @Rs.4.50 2801-3100 mtr @Rs.9.00 3101 mtsr @Rs.13.00
+86 to 90 2000-2500 2000-2500 mtr @Rs.5.00 2501-2800 mtr @Rs.9.00 2801 mtsr @Rs.15.00
+90 to 95 1800-2200 1800-2200 mtr @Rs.7.00 2201-2500 mtr @Rs.10.90 2501 mtsr @Rs.17.00
+96 to 100 1700-2000 1700-2000 mtr @Rs.7.00 2001-2200 mtr @Rs.12.00 2201 mtsr @Rs.17.00
+ABOVE 110 1200-1600 1200-1600 mtr @Rs.8.00 1601-1800 mtr @Rs.16.00 1801 mtsr @Rs.27.00
+
+Category: Inner sheath(pressure extrusion)
+55.1 to 65 1250 1000 to 1500 mtr Rs 0.1
+65.1 to 80 900 800 to 1000 mtr Rs 0.15
+81 and above 550 500 to 600 mtr Rs 0.2
+up to 50 1500 1250 to 1750 mtr Rs 0.1
+1500 1751 to 2200 mtr Rs 0.2
+1500 2201 and above mtr Rs 0.3
+1250 1501 to 2000 mtr Rs 0.2
+1250 2101 and above mtr Rs 0.3
+900 1001 to 1500 mtr Rs 0.25
+900 1501 and above mtr Rs 0.3
+550 601 to 800 mtr Rs 0.3
+550 801 and above mtr Rs 0.4
+
+Category: Outer sheath (normal compound) for cable with round wire armouring
+101 to 105 1700 1000-1300 mrt Rs 10.00 1301-1500 mrt Rs 19.0 1501 mrt Rs 27.0
+106 to 110 1700 900-1100 mrt Rs 10.00 1100-1300 mrt Rs 19.0 1301 mrt Rs 27.0
+20 to 30 6500 4600-5200 mrt Rs 3.00 5200-5900 mrt Rs 4.00 5901 mrt Rs 6.00
+30 to 35 6100 4200-4900 mrt Rs 3.50 4900-5500 mrt Rs 4.50 5501 mrt Rs 6.50
+36 to 40 6100 4000-4500 mrt Rs 4.00 4500-5000 mrt Rs 5.00 5001 mrt Rs 7.00
+41 to 45 4200 2900-3300 mrt Rs 5.50 3300-3800 mrt Rs 6.50 3801 mrt Rs 9.50
+46 to 50 4200 2500-3000 mrt Rs 6.00 3000-3500 mrt Rs 7.00 3501 mrt Rs 9.50
+50 to 55 3800 2600-3000 mrt Rs 6.00 3001-3400 mrt Rs 8.00 3501 mrt Rs 10.00
+56 to 60 3800 2200-2600 mrt Rs 7.00 2601-3000 mrt Rs 9.00 3001 mrt Rs 12.00
+61 to 65 3100 2000-2500 mrt Rs 5.00 2501-2800 mrt Rs 11.0 2801 mrt Rs 14.0
+66 to 70 3100 1900-2300 mrt Rs 5.50 2301-2600 mrt Rs 11.5 2601 mrt Rs 15.0
+71 to 75 2800 1800-2200 mrt Rs 6.00 2201-2500 mrt Rs 12.0 2501 mrt Rs 16.0
+76 to 80 2800 1500-1900 mrt Rs 8.00 1901-2200 mrt Rs 12.0 2201 mrt Rs 16.50
+81 to 85 2400 1500-1800 mrt Rs 9.00 1801-2100 mrt Rs 12.0 2101 mrt Rs 17.0
+86 to 90 2400 1300-1500 mrt Rs 9.00 1501-1700 mrt Rs 12.0 1701 mrt Rs 20.0
+91 to 95 2000 1200-1600 mrt Rs 10.00 1601-1800 mrt Rs 18.0 1801 mrt Rs 26.0
+96 to 100 2000 1100-1300 mrt Rs 10.00 1301-1500 mrt Rs 18.0 1501 mrt Rs 26.0
+ABOVE 100 1450 850-1100 mrt Rs 16.00 1101-1300 mrt Rs 20.00 1300 mrt Rs 30.00
+
+Machine: 3 (1/2) '' Extruder
+Category: Bedding
+15 to 20 3100 3000 to 3200 mtr Rs 0.3
+20 to 25 2200 2000 to 2500 mtr Rs 0.4
+Above 25 1750 1500 to 2000 mtr Rs 0.5
+Up to 15 4100 4000 to 4300 mtr Rs 0.2
+4100 4301 and above mtr Rs 0.5
+3100 3201 and above mtr Rs 0.6
+2200 2501 and above mtr Rs 0.75
+1750 2001 and above mtr Rs 1
+
+Category: Insulation
+120 to 150 2900 2500 to 3000 mtr Rs 0.8
+16 to 25 9000 7000 to 8000 mtr Rs 0.3
+185 to 105 2200 2000 to 2500 mtr Rs 0.9
+225 & 240 1800 1500 to 2000 mtr Rs 1.2
+300 & above 1300 1000 to 1500 mtr Rs 1.5
+35 to 50 5600 5000 to 6000 mtr Rs 0.3
+70 to 95 3900 3500 to 4500 mtr Rs 0.4
+9000 8001 to 12000 mtr Rs 0.6
+9000 12001 and above mtr Rs 0.8
+5600 6001 and 8000 mtr Rs 0.7
+5600 8001 and above mtr Rs 1
+3900 4501 το 5500 mtr Rs 0.8
+3900 5501 and above mtr Rs 1.25
+2900 3001 to 3500 mtr Rs 1.2
+2900 3501 and above mtr Rs 1.75
+2200 2501 to 3000 mtr Rs 1.5
+2200 3001 and above mtr Rs 2
+1800 2001 to 2500 mtr Rs 2
+1800 2501 and above mtr Rs 3
+1300 1501 to 2000 mtr Rs 2.5
+1300 2001 and above mtr Rs 3.5
+
+Machine: SIO-PAS -2
+Category: LV Cble Insulation (0- 3.3 KV)
+Cable 150 sq.mm 11000 9000@Rs.40.00 9001-9500@ Rs 2 /100mtrs 9500 & above @ Rs 2.5 /100mtrs
+Cable 240 sq.mm 9000 7000@Rs.40.00 7001-7500@ Rs 2 /100mtrs 7500 & above @ Rs 2.5 /100mtrs
+Cable 300 sq.mm 8000 6000@Rs.40.00 6001-6500@ Rs 2 /100mrt 6500 & above @ Rs 2.5 /100mtrs
+Cable 400 sq.mm 6500 5000@Rs.40.00 5000-5500@ Rs 3 /100mrt 5500 & above @ Rs 4 /100mtrs
+Cable 500 & Above sq.mm 2500 1200@Rs.40.00 1200-1500@ Rs 4 /100mtr 1500 & above @ Rs 5 /100mtrs
+Cable 70 to 120 sq.mm 12000 10000@Rs.40.00 10001-11000@ Rs 2 /100mtrs 11000 & above @ Rs 2.5 /100mtrs
+Cable 85 sq.mm 10000 8000@Rs.40.00 80001-8500@ Rs 2 /100mtrs 8500 & above @ Rs 2.5 /100mtrs
+
+Sheet: For 6.6 KV 11KV Insulation
+No structured table detected in this sheet by the extractor (content may be heavily merged).
+Sheet: 6 Ext A. Insulation
+Cable Size sq.mm Normal Production Base in Meter Incentive rate (Rs/100 M.)
+Up to 50 6400 6000 to 7000 0.25 6000 to 7000 mts Rs 0.25
+6400 7001 to 7500 0.75 7001 to 7500 mts Rs 0.75
+6400 7501 and above 1 7501 and above mts Rs 1
+70 to 95 5400 5000 to 6000 0.25 5000 to 6000 mts Rs 0.25
+5400 6001 to 6500 0.75 6001 to 6500 mts Rs 0.75
+5400 6501 and above 1 6501 and above mts Rs 1
+120 to 185 4300 4000 to 5000 0.06 4000 to 5000 mts Rs 0.06
+4300 5001 to 5500 1 5001 to 5500 mts Rs 1
+4300 5501 and above 1.25 5501 and above mts Rs 1.25
+225 to 300 3800 3500 to 4000 1 3500 to 4000 mts Rs 1
+3800 4001 to 4200 1.5 4001 to 4200 mts Rs 1.5
+3800 4201 and above 1.75 4201 and above mts Rs 1.75
+400 to 625 2700 2500 to 3000 1.5 2500 to 3000 mts Rs 1.5
+2700 3001 to 3200 2.5 3001 to 3200 mts Rs 2.5
+2700 3201 and above 2.75 3201 and above mts Rs 2.75
+Above 625 1050 1000 to 1200 2 1000 to 1200 mts Rs 2
+1050 1201 to 1300 3 1201 to 1300 mts Rs 3
+1050 1301 and above 3.5 1301 and above mts Rs 3.5
+
+Sheet: Inner sheath (Pressure Extrusio
+1.0 up to 55 1000 800 to 1000 0.1 800 to 1000 mtr Rs 0.1
+up to 56 1000 1001 to 1250 0.2 1001 to 1250 mtr Rs 0.2
+up to 57 1000 1251 and above 0.3 1251 and above mtr Rs 0.3
+2.0 55.1 to 65 850 700 to 900 0.1 700 to 900 mtr Rs 0.1
+55.1 to 66 850 901 to 1400 0.2 901 to 1400 mtr Rs 0.2
+55.1 to 67 850 1401 and above 0.3 1401 and above mtr Rs 0.3
+3.0 65.1 to 80 700 300 to 800 0.15 300 to 800 mtr Rs 0.15
+65.1 to 81 700 801 to 1000 0.25 801 to 1000 mtr Rs 0.25
+65.1 to 82 700 1001 and above 0.3 1001 and above mtr Rs 0.3
+4.0 81 and above 400 400 to 500 0.2 400 to 500 mtr Rs 0.2
+82 and above 400 501 10 600 0.3 501 10 600 mtr Rs 0.3
+83 and above 400 601 and above 0.4 601 and above mtr Rs 0.4
+
+Machine: SIO-PLAS 1
+Sheet: 6 Ext A. Insulation
+Up to 50 6400 6000 to 7000 0.25 6000 to 7000 mts Rs 0.25
+6400 7001 to 7500 0.75 7001 to 7500 mts Rs 0.75
+6400 7501 and above 1 7501 and above mts Rs 1
+70 to 95 5400 5000 to 6000 0.25 5000 to 6000 mts Rs 0.25
+5400 6001 to 6500 0.75 6001 to 6500 mts Rs 0.75
+5400 6501 and above 1 6501 and above mts Rs 1
+120 to 185 4300 4000 to 5000 0.06 4000 to 5000 mts Rs 0.06
+4300 5001 to 5500 1 5001 to 5500 mts Rs 1
+4300 5501 and above 1.25 5501 and above mts Rs 1.25
+225 to 300 3800 3500 to 4000 1 3500 to 4000 mts Rs 1
+3800 4001 to 4200 1.5 4001 to 4200 mts Rs 1.5
+3800 4201 and above 1.75 4201 and above mts Rs 1.75
+400 to 625 2700 2500 to 3000 1.5 2500 to 3000 mts Rs 1.5
+2700 3001 to 3200 2.5 3001 to 3200 mts Rs 2.5
+2700 3201 and above 2.75 3201 and above mts Rs 2.75
+Above 625 1050 1000 to 1200 2 1000 to 1200 mts Rs 2
+1050 1201 to 1300 3 1201 to 1300 mts Rs 3
+1050 1301 and above 3.5 1301 and above mts Rs 3.5
+
+Sheet: Inner sheath (Pressure Extrusio
+1.0 up to 55 1000 800 to 1000 0.1 800 to 1000 mtr Rs 0.1
+up to 56 1000 1001 to 1250 0.2 1001 to 1250 mtr Rs 0.2
+up to 57 1000 1251 and above 0.3 1251 and above mtr Rs 0.3
+2.0 55.1 to 65 850 700 to 900 0.1 700 to 900 mtr Rs 0.1
+55.1 to 66 850 901 to 1400 0.2 901 to 1400 mtr Rs 0.2
+55.1 to 67 850 1401 and above 0.3 1401 and above mtr Rs 0.3
+3.0 65.1 to 80 700 300 to 800 0.15 300 to 800 mtr Rs 0.15
+65.1 to 81 700 801 to 1000 0.25 801 to 1000 mtr Rs 0.25
+65.1 to 82 700 1001 and above 0.3 1001 and above mtr Rs 0.3
+4.0 81 and above 400 400 to 500 0.2 400 to 500 mtr Rs 0.2
+82 and above 400 501 10 600 0.3 501 10 600 mtr Rs 0.3
+83 and above 400 601 and above 0.4 601 and above mtr Rs 0.4
+
+Sheet: 120mm inner sheath
+S.N. CABLE DIAMETER IN MM TARGET PRODUCTION DIETER BASE 1 INCENTIVE BASE IN METER Rate BASE 2 Per 100 mtr.
+up to 15 14000 11000 TO 16000 Rs.1.00 11000 TO 16000 mtr Rs.1.00
+16001 AND ABOVE Rs.2.00 16001 AND ABOVE mtr Rs.2.00
+2.0 15.1 to 25 13000 10000 TO 13000 Rs.1.00 10000 TO 13000 mtr Rs.1.00
+13O01AN D ABOVE Rs.2.00 13O01AN D ABOVE mtr Rs.2.00
+3.0 25.1 to 35 11000 8000 TO 11000 Rs.1.50 8000 TO 11000 mtr Rs.1.50
+11001 AND ABOVE Rs.2.00 11001 AND ABOVE mtr Rs.2.00
+4.0 35.1 to 40 9000 6500 TO 9000 Rs.1.50 6500 TO 9000 mtr Rs.1.50
+9001 AND ABOVE Rs.2.00 9001 AND ABOVE mtr Rs.2.00
+5.0 40.1 to 45 7000 5000 TO 7000 Rs 2.00 5000 TO 7000 mtr Rs 2.00
+7001 AND ABOVE Rs.3.00 7001 AND ABOVE mtr Rs.3.00
+6.0 45.1 to 50 6000 4000 TO 6000 Rs 2.50 4000 TO 6000 mtr Rs 2.50
+6001 AND ABOVE Rs.3.50 6001 AND ABOVE mtr Rs.3.50
+7.0 50.1 and above 5000 3000 TO 5000 Rs 2.50 3000 TO 5000 mtr Rs 2.50
+5001 AND ABOVE Rs.3.50 5001 AND ABOVE mtr Rs.3.50
+
+Sheet: 120mm-B) OUTER SHEATH
+1 1 Up to 15 10000 6500 TO 8000 Rs.3.00 6500 TO 8000 mtr Rs.3.00
+8001 AND ABOVE Rs.4.00 6500 TO 8000 mtr Rs.3.00 mtr Rs.4.00
+2 15.1 to 25 8000 5200 TO 6400 Rs.6.00 5200 TO 6400 mtr Rs.6.00
+6401 AND ABOVE Rs.8.00 5200 TO 6400 mtr Rs.6.00 mtr Rs.8.00
+3 2S.1 to 35 7000 4500 TO 5600 Rs.6.00 4500 TO 5600 mtr Rs.6.00
+5601 AND ABOVE Rs.8.00 4500 TO 5600 mtr Rs.6.00 mtr Rs.8.00
+4 4 35.1 to 40 6000 3900 TO 4800 Rs.7.00 3900 TO 4800 mtr Rs.7.00
+4801 AND ABOVE RS.9.00 3900 TO 4800 mtr Rs.7.00 mtr RS.9.00
+5 5 40.1 to 45 SOOO 3000 TO 4000 Rs 7.00 3000 TO 4000 mtr Rs 7.00
+4001 AND ABOVE Rs.9.00 3000 TO 4000 mtr Rs 7.00 mtr Rs.9.00
+6 6 45.1 to 50 4800 2800 TO 3800 Rs7.OO 2800 TO 3800 mtr Rs7.OO
+38O1AND ABOVE Rs.9.00 2800 TO 3800 mtr Rs7.OO mtr Rs.9.00
+7 7 50.1 and above 4500 2500 TO 3500 Rs 8.00 2500 TO 3500 mtr Rs 8.00
+3501 AND ABOVE Rs.10.00 2500 TO 3500 mtr Rs 8.00 mtr Rs.10.00
+
+Machine: 150-MM-SHEATHING-Xq
+Sheet: 150-MM-SHEATHING-Xq
+20 to 30 8000 5600-6400 Rs.2.00 5600-6400 mtr @Rs.2.00
+6401-7200 Rs.3.00 6401-7200 mtr @Rs.3.00
+7201 Rs.4.50 7201 mtsr @Rs.4.50
+30 to 35 7200 5100-5700 Rs.3.00 5100-5700 mtr @Rs.3.00
+5701-6500 Rs.3.50 5701-6500 mtr @Rs.3.50
+6501 Rs.5.00 6501 mtsr @Rs.5.00
+36 to 40 7200 4500-5000 Rs.3.00 4500-5000 mtr @Rs.3.00
+5000-6000 Rs.3.50 5000-6000 mtr @Rs.3.50
+6001.. Rs.5.50 6001.. mtsr @Rs.5.50
+40 to 45 6200 43004900 Rs.3.00 43004900 mtr @Rs.3.00
+4901-5600 Rs.4.50 4901-5600 mtr @Rs.4.50
+5601 Rs.6.50 5601 mtsr @Rs.6.50
+46 to 50 6200 4000-4500 Rs.3.00 4000-4500 mtr @Rs.3.00
+4501-5000 Rs.5.00 4501-5000 mtr @Rs.5.00
+5001 Rs.7.00 5001 mtsr @Rs.7.00
+50 to 55 5500 3800-4400 Rs.4.00 . 3800-4400 mtr @Rs.4.00 .
+4401-5000 Rs.5.00 4401-5000 mtr @Rs.5.00
+5001 Rs.7.50 5001 mtsr @Rs.7.50
+56 to 60 5500 3500-4900 Rs.4.50 3500-4900 mtr @Rs.4.50
+4001-4500 Rs.6.00 4001-4500 mtr @Rs.6.00
+4501 Rs.8.00 I 4501 mtsr @Rs.8.00 I
+60 to 64 4500 3100-3600 Rs.5.00 3100-3600 mtr @Rs.5.00
+3601-4000 Rs.7.00. 3601-4000 mtr @Rs.7.00.
+4001 Rs.9.00 4001 mtsr @Rs.9.00
+66 to 70 4500 2900-3400 Rs.5.50 2900-3400 mtr @Rs.5.50
+3400-3800 Rs.7.00 3400-3800 mtr @Rs.7.00
+3801 Rs.10.00 3801 mtsr @Rs.10.00
+70 to75 4000 2700-3200 Rs.5.00 2700-3200 mtr @Rs.5.00
+3201-3600 Rs.7.00 3201-3600 mtr @Rs.7.00
+3601 Rs.12.00 3601 mtsr @Rs.12.00
+76 to 80 4000 2500-3000 Rs.5.50 2500-3000 mtr @Rs.5.50
+3001-3409 Rs.8.00 3001-3409 mtr @Rs.8.00
+3401 Rs.12.00 3401 mtsr @Rs.12.00
+80 to 85 3500 2200-28.00 Rs.4.50 2200-28.00 mtr @Rs.4.50
+2801-3100 Rs.9.00 2801-3100 mtr @Rs.9.00
+3101 Rs.13.00 3101 mtsr @Rs.13.00
+86 to 90 3500 2000-2500 Rs.5.00 2000-2500 mtr @Rs.5.00
+2501-2800 Rs.9.00 2501-2800 mtr @Rs.9.00
+2801 Rs.15.00 2801 mtsr @Rs.15.00
+90 to 95 2800 1800-2200 Rs.7.00 1800-2200 mtr @Rs.7.00
+2201-2500 iks.10.90 2201-2500 mtr @iks.10.90
+2501 Rs.17.00 2501 mtsr @Rs.17.00
+96 to 100 2800 1700-2000, Rs.7.00 1700-2000, mtr @Rs.7.00
+2001-2200 Rs:12.00 2001-2200 mtr @Rs:12.00
+2201 • Rs.17.00 2201 mtsr @•
+Rs.17.00
+100 to 105 2500 1600L2000 Rs.7.00 1600L2000 mtr @Rs.7.00
+2001-2200 Rs.15.00 2001-2200 mtr @Rs.15.00
+2201 Rs.18.00 2201 mtsr @Rs.18.00
+106 to 110 2500 1300-1700 Rs.7.00 1300-1700 mtr @Rs.7.00
+1701-2000 Rs.15.00 1701-2000 mtr @Rs.15.00
+2001 R4.22.00 2001 mtsr @R4.22.00
+ABOVE )10 2000 12.00-1600 Rs.8.00 12.00-1600 mtr @Rs.8.00
+1601-1800 RS.16.00 1601-1800 mtr @RS.16.00
+
+Machine: PVC (R) DEPARTMENT
+Sheet: PVC (R) DEPARTMENT
+UP TO25 2500 2000-2500 2 10 2000-2500 mtr Rs 2
+2500 2501-3000 3 10 2501-3000 mtr Rs 3
+2500 3001 and above 4 10 3001 and above mtr Rs 4
+25.1-40 2000 1800-2100 2 10 1800-2100 mtr Rs 2
+2000 2101-2500 3 10 2101-2500 mtr Rs 3
+2000 2501 and above 5 10 2501 and above mtr Rs 5
+40.1-50 1500 1200-1500 3 15 1200-1500 mtr Rs 3
+1500 1501-2000 5 15 1501-2000 mtr Rs 5
+1500 2001 and above 7 15 2001 and above mtr Rs 7
+50.1-60 1200 1000-1200 5 20 1000-1200 mtr Rs 5
+1200 1201-1500 7 20 1201-1500 mtr Rs 7
+1200 1501 and above 8 20 1501 and above mtr Rs 8
+60.1-70 1000 700-900 6 25 700-900 mtr Rs 6
+1000 901-1200 7 25 901-1200 mtr Rs 7
+1000 1201 and above 9 25 1201 and above mtr Rs 9
+70.1-80 700 500-700 6 25 500-700 mtr Rs 6
+700 701-1000 7 25 701-1000 mtr Rs 7
+700 1001 and above 9 25 1001 and above mtr Rs 9
+80.1-90 500 400-500 7 30 400-500 mtr Rs 7
+500 501-700 8 30 501-700 mtr Rs 8
+500 701and above 9 30 701and above mtr Rs 9
+above 90 500 350-500 9 35 350-500 mtr Rs 9
+500 501-700 10 35 501-700 mtr Rs 10
+500 701 and above 11 35 701 and above mtr Rs 11
+
+Machine: HT-XLPE CABLES
+Sheet: HT-XLPE CABLES (With center & s
+Upto 120 mm2 22 kv (E or UE) 1000 1000 to 1500 8
+Upto 120 mm2 22 kv (E or UE) 1000 1501 to 2000 10
+Upto 120 mm2 22 kv (E or UE) 1000 2001 to 2400 15
+Upto 120 mm2 22 kv (E or UE) 1000 Above 2000 22
+Above 120 mm2 22 kv (E or UE) 800 800 to 1200 8
+Above 120 mm2 22 kv (E or UE) 800 1201 to 1600 10
+Above 120 mm2 22 kv (E or UE) 800 1601 to 2000 15
+Above 120 mm2 22 kv (E or UE) 800 Above 2000 22
+
+Machine: DRUM TWISTER IIIrd
+Sheet: Sheet1
+Upto 240 mm² 11kv (E or UE) 1500 1200 to 1600 8 1200 to 1600 Mtr Rs. 8
+Upto 240 mm² 11kv (E or UE) 1500 1601 to 2000 10 1601 to 2000 Mtr Rs. 10
+Upto 240 mm² 11kv (E or UE) 1500 2001 to 2400 15 2001 to 2400 Mtr Rs. 15
+Upto 240 mm² 11kv (E or UE) 1500 Above 2401 22 Above 2401 Mtr Rs. 22
+Above 240 mm² 11 kv (E or UE) 1300 1100 to 1600. 8 1100 to 1600. Mtr Rs. 8
+Above 240 mm² 11 kv (E or UE) 1300 1601 to 2000 10 1601 to 2000 Mtr Rs. 10
+Above 240 mm² 11 kv (E or UE) 1300 2001 to 2400 15 2001 to 2400 Mtr Rs. 15
+Above 240 mm² 11 kv (E or UE) 1300 Above 2401 22 Above 2401 Mtr Rs. 22

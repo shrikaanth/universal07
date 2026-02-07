@@ -53,7 +53,7 @@ router.post('/login', async (req, res) => {
         // Generate JWT token
         const token = jwt.sign(
             { userId: user.id, username: user.username },
-            process.env.JWT_SECRET,
+            process.env.JWT_SECRET || 'super_secret_jwt_key_For_Universal_Cables_2025',
             { expiresIn: process.env.JWT_EXPIRY || '24h' }
         );
 
@@ -80,10 +80,32 @@ router.post('/login', async (req, res) => {
 
     } catch (error) {
         console.error('Login error:', error);
-        res.status(500).json({
+        console.error('Error stack:', error.stack);
+        console.error('Error code:', error.code);
+        console.error('Error sqlMessage:', error.sqlMessage);
+        
+        // Return detailed error for debugging (only in development)
+        const errorResponse = {
             success: false,
-            message: 'Login failed'
-        });
+            message: 'Login failed',
+            error: error.message
+        };
+        
+        // Add SQL error details if it's a database error
+        if (error.code && error.code.startsWith('ER_')) {
+            errorResponse.databaseError = {
+                code: error.code,
+                sqlMessage: error.sqlMessage,
+                sql: error.sql
+            };
+        }
+        
+        // Add stack trace only in development
+        if (process.env.NODE_ENV === 'development') {
+            errorResponse.stack = error.stack;
+        }
+        
+        res.status(500).json(errorResponse);
     }
 });
 

@@ -268,6 +268,9 @@ CREATE TABLE production_entries (
     hours_run DECIMAL(5,2),
     workers_count INT DEFAULT 1,
     size_changeovers INT DEFAULT 0,
+    faults_repaired INT DEFAULT 0,
+    cable_diameter DECIMAL(10,2),
+    oc_number VARCHAR(50),
     remarks TEXT,
     
     -- Access Control

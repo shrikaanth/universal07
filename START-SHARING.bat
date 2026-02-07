@@ -1,52 +1,94 @@
 @echo off
-title Universal Cables - Share Setup
-color 0A
+REM 🚀 Universal Cables - Quick Share (Windows)
+REM This script starts your app and creates shareable URLs with ngrok
 
 echo.
-echo ============================================
-echo   Universal Cables - Quick Share Setup
-echo ============================================
+echo 🚀 Starting Universal Cables App Sharing...
 echo.
 
-REM Check if ngrok exists in current directory
-if not exist "ngrok.exe" (
-    echo [ERROR] ngrok.exe not found!
+REM Check if ngrok is installed
+where ngrok >nul 2>&1
+if %ERRORLEVEL% NEQ 0 (
+    echo ❌ ngrok is not installed!
     echo.
-    echo Please download ngrok:
-    echo 1. Open: https://ngrok.com/download
-    echo 2. Click "Download for Windows"
-    echo 3. Extract ngrok.exe to this folder:
-    echo    %~dp0
-    echo 4. Run this script again
+    echo Install it:
+    echo   1. Download from: https://ngrok.com/download
+    echo   2. Extract ngrok.exe to a folder in your PATH
+    echo   3. Sign up at https://dashboard.ngrok.com
+    echo   4. Run: ngrok config add-authtoken YOUR_TOKEN
     echo.
     pause
     exit /b 1
 )
 
-echo [1/3] Starting Backend Tunnel (Port 5004)...
-start "Backend Tunnel - DO NOT CLOSE" cmd /k "title Backend API Tunnel && color 0B && ngrok http 5004"
+REM Get script directory
+set "SCRIPT_DIR=%~dp0"
+set "BACKEND_DIR=%SCRIPT_DIR%backend"
+set "FRONTEND_DIR=%SCRIPT_DIR%frontend"
+
+REM Check if directories exist
+if not exist "%BACKEND_DIR%" (
+    echo ❌ Backend directory not found: %BACKEND_DIR%
+    pause
+    exit /b 1
+)
+
+if not exist "%FRONTEND_DIR%" (
+    echo ❌ Frontend directory not found: %FRONTEND_DIR%
+    pause
+    exit /b 1
+)
+
+echo ✅ Found backend and frontend directories
+echo.
+
+REM Start backend
+echo 📦 Starting backend server...
+start "Universal Backend" cmd /k "cd /d %BACKEND_DIR% && npm start"
+timeout /t 3 /nobreak >nul
+
+REM Start frontend
+echo 📦 Starting frontend server...
+start "Universal Frontend" cmd /k "cd /d %FRONTEND_DIR% && npm start"
 timeout /t 5 /nobreak >nul
 
-echo [2/3] Starting Frontend Tunnel (Port 3000)...
-start "Frontend Tunnel - DO NOT CLOSE" cmd /k "title Frontend Web Tunnel && color 0C && ngrok http 3000"
-timeout /t 5 /nobreak >nul
+REM Start ngrok tunnels
+echo.
+echo 🌐 Starting ngrok tunnels...
+echo.
+
+REM Backend tunnel
+echo Backend tunnel (port 5001):
+start "ngrok Backend" cmd /k "ngrok http 5001"
+timeout /t 2 /nobreak >nul
+
+REM Frontend tunnel
+echo Frontend tunnel (port 3000):
+start "ngrok Frontend" cmd /k "ngrok http 3000"
+timeout /t 3 /nobreak >nul
 
 echo.
-echo ============================================
-echo   SUCCESS! Tunnels are running!
-echo ============================================
+echo ✅ All services started!
 echo.
-echo NEXT STEPS:
+echo ════════════════════════════════════════════
 echo.
-echo 1. Look at the two new windows that opened
-echo 2. Find the HTTPS URLs (they look like: https://xxxx.ngrok.io)
-echo 3. The FRONTEND URL (port 3000) is what you SHARE
-echo 4. Copy the BACKEND URL (port 5004) 
-echo 5. Open frontend\.env and paste backend URL there
-echo 6. Restart your frontend (npm start)
+echo 📋 YOUR SHAREABLE URLs:
 echo.
-echo SHARING URL: Use the Frontend URL (port 3000)
+echo Visit ngrok dashboard to see your URLs:
+echo   http://127.0.0.1:4040 (Backend tunnel)
+echo   http://127.0.0.1:4041 (Frontend tunnel - if available)
 echo.
-echo Press any key to open ngrok web dashboard...
+echo ════════════════════════════════════════════
+echo.
+echo ⚠️  IMPORTANT:
+echo 1. Keep all terminal windows OPEN
+echo 2. Copy the backend URL from ngrok dashboard (http://127.0.0.1:4040)
+echo 3. Update frontend\.env with:
+echo    REACT_APP_API_URL=https://YOUR-BACKEND-URL.ngrok.io/api
+echo 4. Restart frontend after updating .env
+echo 5. Share the FRONTEND URL with others!
+echo.
+echo ════════════════════════════════════════════
+echo.
+echo Press any key to exit (services will keep running)...
 pause >nul
-start http://127.0.0.1:4040

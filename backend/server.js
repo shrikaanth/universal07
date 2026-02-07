@@ -1,10 +1,13 @@
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
+const fs = require('fs');
+const path = require('path');
 const { testConnection } = require('./config/database');
 
 // Load environment variables
 dotenv.config();
+
 
 // Import routes
 const authRoutes = require('./routes/auth.routes');
@@ -14,7 +17,8 @@ const approvalRoutes = require('./routes/approval.routes');
 const reportRoutes = require('./routes/report.routes');
 const dashboardRoutes = require('./routes/dashboard.routes');
 const uploadRoutes = require('./routes/upload.routes');
-const schemeRoutes = require('./routes/scheme.routes'); // Added schemeRoutes
+const schemeRoutes = require('./routes/scheme.routes');
+const analyticsRoutes = require('./routes/analytics.routes');
 
 // Initialize Express app
 const app = express();
@@ -28,6 +32,15 @@ app.use(cors({
 }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+
+// Request Logging Middleware
+app.use((req, res, next) => {
+    console.log(`[${new Date().toISOString()}] ${req.method} ${req.originalUrl}`);
+    if (req.body && Object.keys(req.body).length > 0) {
+        console.log('Body:', JSON.stringify(req.body));
+    }
+    next();
+});
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
@@ -47,6 +60,14 @@ app.use('/api/reports', reportRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/upload', uploadRoutes);
 app.use('/api/schemes', schemeRoutes);
+app.use('/api/analytics', analyticsRoutes);
+
+// Serve Uploads
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
+
+// Debug Routes (Temporary)
+const debugRoutes = require('./routes/debug.routes');
+app.use('/api/debug', debugRoutes);
 
 // Error handling middleware
 app.use((err, req, res, next) => {
@@ -58,12 +79,24 @@ app.use((err, req, res, next) => {
     });
 });
 
-// 404 handler
-app.use((req, res) => {
-    res.status(404).json({
-        success: false,
-        message: 'Route not found'
-    });
+// Serve Static Frontend (Place after API routes)
+
+// Check if 'public' folder exists locally (Production/Bundled structure)
+let buildPath = path.join(__dirname, 'public');
+
+// If not, verify if we are in dev environment and try sibling folder
+if (!fs.existsSync(buildPath)) {
+    buildPath = path.join(__dirname, '../frontend/build');
+}
+
+console.log(`Serving static frontend from: ${buildPath}`);
+
+// Serve static files
+app.use(express.static(buildPath));
+
+// Handle React Routing (Catch-all for non-API routes)
+app.get('*', (req, res) => {
+    res.sendFile(path.join(buildPath, 'index.html'));
 });
 
 // Start server
